@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:hesba/Core/constants/app_assets.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
+import 'package:hesba/Core/routes/app_routes.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/widgets/section_header.dart';
 import 'package:hesba/features/home/data/category_model.dart';
 import 'package:hesba/features/home/data/transaction_model.dart';
-import 'package:hesba/features/home/presentation/views/widgets/categories_list_view.dart';
+import 'package:hesba/features/home/presentation/views/widgets/home_category_list.dart';
 import 'package:hesba/features/home/presentation/views/widgets/month_selector.dart';
 import 'package:hesba/features/home/presentation/views/widgets/summary_card.dart';
 import 'package:hesba/features/home/presentation/views/widgets/transaction_item.dart';
@@ -44,12 +46,14 @@ class HomeViewBody extends StatelessWidget {
                   onActionTap: () {},
                 ),
                 AppGap.vSm,
-                CategoriesListView(categories: categories),
+                HomeCategoryList(categories: categories),
                 AppGap.vXl,
                 SectionHeader(
                   title: context.l10n.latestTransactions,
                   actionText: context.l10n.seeAll,
-                  onActionTap: () {},
+                  onActionTap: () {
+                    GoRouter.of(context).push(AppRoutes.transactionView);
+                  },
                 ),
                 AppGap.vMd,
               ],
@@ -69,37 +73,37 @@ class HomeViewBody extends StatelessWidget {
 }
 
 List<TransactionModel> transactions = [
-  TransactionModel(
-    imageLight: AppAssets.foodLight,
-    imageDark: AppAssets.foodDark,
-    title: S.current.food,
-    subtitle: 'غداء عمل مطعم الفيروز',
-    amount: '85 ج.م',
-    time: '02:30 م',
-    type: TransactionType.expense,
-  ),
-  TransactionModel(
-    imageLight: AppAssets.transportLight,
-    imageDark: AppAssets.transportDark,
-    title: S.current.transportation,
-    subtitle: 'أوبر إلى المكتب',
-    amount: '55 ج.م',
-    time: '03:30 م',
-    type: TransactionType.expense,
-  ),
-  TransactionModel(
-    imageLight: AppAssets.transportLight,
-    imageDark: AppAssets.transportDark,
-    title: S.current.transportation,
-    subtitle: 'أوبر إلى المكتب',
-    amount: '55 ج.م',
-    time: '03:30 م',
-    type: TransactionType.income,
-  ),
+  // TransactionModel(
+  //   imageLight: AppAssets.foodLight,
+  //   imageDark: AppAssets.foodDark,
+  //   title: S.current.foodAndDrinks,
+  //   subtitle: 'غداء عمل مطعم الفيروز',
+  //   amount: '85 ج.م',
+  //   time: '02:30 م',
+  //   type: TransactionType.expense,
+  // ),
+  // TransactionModel(
+  //   imageLight: AppAssets.transportLight,
+  //   imageDark: AppAssets.transportDark,
+  //   title: S.current.transportation,
+  //   subtitle: 'أوبر إلى المكتب',
+  //   amount: '55 ج.م',
+  //   time: '03:30 م',
+  //   type: TransactionType.expense,
+  // ),
+  // TransactionModel(
+  //   imageLight: AppAssets.transportLight,
+  //   imageDark: AppAssets.transportDark,
+  //   title: S.current.transportation,
+  //   subtitle: 'أوبر إلى المكتب',
+  //   amount: '55 ج.م',
+  //   time: '03:30 م',
+  //   type: TransactionType.income,
+  // ),
 ];
 List<CategoryModel> categories = [
   CategoryModel(
-    title: S.current.food,
+    title: S.current.foodAndDrinks,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.foodLight,
     imageDark: AppAssets.foodDark,
@@ -118,9 +122,33 @@ List<CategoryModel> categories = [
     imageDark: AppAssets.invoicesDark,
   ),
   CategoryModel(
-    title: S.current.food,
+    title: S.current.shopping,
     totalAmount: '1,200 ج.م',
-    imageLight: AppAssets.foodLight,
-    imageDark: AppAssets.foodDark,
+    imageLight: AppAssets.shoppingLight,
+    imageDark: AppAssets.shoppingDark,
+  ),
+  CategoryModel(
+    title: S.current.health,
+    totalAmount: '1,200 ج.م',
+    imageLight: AppAssets.healthLight,
+    imageDark: AppAssets.healthDark,
+  ),
+  CategoryModel(
+    title: S.current.entertainment,
+    totalAmount: '1,200 ج.م',
+    imageLight: AppAssets.entertainmentLight,
+    imageDark: AppAssets.entertainmentDark,
+  ),
+  CategoryModel(
+    title: S.current.education,
+    totalAmount: '1,200 ج.م',
+    imageLight: AppAssets.educationLight,
+    imageDark: AppAssets.educationDark,
+  ),
+  CategoryModel(
+    title: S.current.other,
+    totalAmount: '1,200 ج.م',
+    imageLight: AppAssets.otherLight,
+    imageDark: AppAssets.otherDark,
   ),
 ];

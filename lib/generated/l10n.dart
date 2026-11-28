@@ -705,9 +705,19 @@ class S {
     );
   }
 
-  /// `Food`
-  String get food {
-    return Intl.message('Food', name: 'food', desc: '', args: []);
+  /// `Food & Drinks`
+  String get foodAndDrinks {
+    return Intl.message(
+      'Food & Drinks',
+      name: 'foodAndDrinks',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Bills`
+  String get bills {
+    return Intl.message('Bills', name: 'bills', desc: '', args: []);
   }
 
   /// `Transportation`
@@ -720,9 +730,34 @@ class S {
     );
   }
 
-  /// `Bills`
-  String get bills {
-    return Intl.message('Bills', name: 'bills', desc: '', args: []);
+  /// `Shopping`
+  String get shopping {
+    return Intl.message('Shopping', name: 'shopping', desc: '', args: []);
+  }
+
+  /// `Health`
+  String get health {
+    return Intl.message('Health', name: 'health', desc: '', args: []);
+  }
+
+  /// `Entertainment`
+  String get entertainment {
+    return Intl.message(
+      'Entertainment',
+      name: 'entertainment',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Education`
+  String get education {
+    return Intl.message('Education', name: 'education', desc: '', args: []);
+  }
+
+  /// `Other`
+  String get other {
+    return Intl.message('Other', name: 'other', desc: '', args: []);
   }
 
   /// `Salary`
@@ -780,6 +815,61 @@ class S {
     return Intl.message(
       'Updated Just Now',
       name: 'updatedJustNow',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Home`
+  String get home {
+    return Intl.message('Home', name: 'home', desc: '', args: []);
+  }
+
+  /// `Transactions`
+  String get transactions {
+    return Intl.message(
+      'Transactions',
+      name: 'transactions',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Statistics`
+  String get statistics {
+    return Intl.message('Statistics', name: 'statistics', desc: '', args: []);
+  }
+
+  /// `My Account`
+  String get account {
+    return Intl.message('My Account', name: 'account', desc: '', args: []);
+  }
+
+  /// `No transactions this month`
+  String get noTransactionsThisMonth {
+    return Intl.message(
+      'No transactions this month',
+      name: 'noTransactionsThisMonth',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Tap + to add your first transaction`
+  String get addFirstTransactionHint {
+    return Intl.message(
+      'Tap + to add your first transaction',
+      name: 'addFirstTransactionHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Add Transaction`
+  String get addTransaction {
+    return Intl.message(
+      'Add Transaction',
+      name: 'addTransaction',
       desc: '',
       args: [],
     );

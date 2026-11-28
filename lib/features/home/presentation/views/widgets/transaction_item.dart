@@ -35,13 +35,19 @@ class TransactionItem extends StatelessWidget {
                 color: context.colors.primary.withValues(alpha: 0.2),
                 width: AppBorderWidth.thin,
               ),
-              color: context.colors.primary.withValues(alpha: 0.1),
+              color: _transactionModel.type == TransactionType.income
+                  ? context.colors.income.withValues(alpha: 0.1)
+                  : context.colors.primary.withValues(alpha: 0.1),
+
               shape: BoxShape.circle,
             ),
             child: ThemedSvgIcon(
               lightIcon: _transactionModel.imageLight,
               darkIcon: _transactionModel.imageDark,
               fit: BoxFit.scaleDown,
+              color: _transactionModel.type == TransactionType.income
+                  ? context.colors.income
+                  : context.colors.primary,
             ),
           ),
           AppGap.hSm,

@@ -9,6 +9,7 @@ import 'package:hesba/features/Auth/presentation/views/privacy_policy_view.dart'
 import 'package:hesba/features/Auth/presentation/views/sign_up_view.dart';
 import 'package:hesba/features/Auth/presentation/views/terms_and_conditions_view.dart';
 import 'package:hesba/features/home/presentation/views/home_view.dart';
+import 'package:hesba/features/home/presentation/views/transaction_view.dart';
 
 const Set<String> _loggedOutOnlyRoutes = {AppRoutes.login, AppRoutes.signup};
 
@@ -55,7 +56,7 @@ final routerProvider = Provider<GoRouter>((ref) {
         return AppRoutes.homeView;
       }
 
-      return null; // كمّل عادي
+      return null;
     },
     routes: [
       GoRoute(
@@ -77,6 +78,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.homeView,
         builder: (context, state) => const HomeView(),
+      ),
+      GoRoute(
+        path: AppRoutes.transactionView,
+        builder: (context, state) => const TransactionView(),
       ),
     ],
   );
