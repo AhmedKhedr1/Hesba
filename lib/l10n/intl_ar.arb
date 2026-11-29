@@ -95,6 +95,9 @@
   "account": "حسابي",
   "noTransactionsThisMonth": "مفيش عمليات في الشهر ده",
   "addFirstTransactionHint": "اضغط + لإضافة أول عملية",
-  "addTransaction": "إضافة عملية"
+  "addTransaction": "إضافة عملية",
+  "saveTransaction": "حفظ العملية",
+    "income": "دخل",
+  "expense": "مصروف"
 
 }

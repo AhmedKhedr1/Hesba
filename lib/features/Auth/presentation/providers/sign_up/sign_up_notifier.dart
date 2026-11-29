@@ -18,13 +18,15 @@ class SignUpNotifier extends Notifier<SignUpState> {
   }) async {
     if (state is SignUpLoading) return;
     state = SignUpLoading();
-    final result = await ref
-        .read(authRepoProvider)
-        .createUserWithEmailAndPassword(
-          name: name,
-          email: email,
-          password: password,
-        );
+    final authRepo = ref.read(authRepoProvider);
+
+    final result = await authRepo.createUserWithEmailAndPassword(
+      name: name,
+      email: email,
+      password: password,
+    );
+    if (!ref.mounted) return;
+
     state = result.fold<SignUpState>(
       (failure) => SignUpFailure(errMessage: failure.message),
       (user) => SignUpSuccess(user: user),

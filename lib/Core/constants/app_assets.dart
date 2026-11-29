@@ -38,4 +38,14 @@ class AppAssets {
   static final String shoppingDark = '$_iconpath/shopping_dark.svg';
   static final String searchLight = '$_iconpath/search_light.svg';
   static final String searchDark = '$_iconpath/search_dark.svg';
+  static final String homeLight = '$_iconpath/home_light.svg';
+  static final String homeDark = '$_iconpath/home_dark.svg';
+    static final String accountLight = '$_iconpath/account_light.svg';
+  static final String accountDark = '$_iconpath/account_dark.svg';
+    static final String statisticsLight = '$_iconpath/statistics_light.svg';
+  static final String statisticsDark = '$_iconpath/statistics_dark.svg';
+    static final String transactionsLight = '$_iconpath/transactions_light.svg';
+  static final String transactionsDark = '$_iconpath/transactions_dark.svg';
+    static final String addLight = '$_iconpath/add_light.svg';
+  static final String addDark = '$_iconpath/add_dark.svg';
 }

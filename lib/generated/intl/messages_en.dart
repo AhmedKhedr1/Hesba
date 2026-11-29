@@ -114,6 +114,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Enter your full name",
     ),
     "entertainment": MessageLookupByLibrary.simpleMessage("Entertainment"),
+    "expense": MessageLookupByLibrary.simpleMessage("Expense"),
     "foodAndDrinks": MessageLookupByLibrary.simpleMessage("Food & Drinks"),
     "forgotPassword": MessageLookupByLibrary.simpleMessage("Forgot Password?"),
     "fullName": MessageLookupByLibrary.simpleMessage("Full Name"),
@@ -123,6 +124,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "health": MessageLookupByLibrary.simpleMessage("Health"),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
     "iAgreeTo": MessageLookupByLibrary.simpleMessage("I agree to the"),
+    "income": MessageLookupByLibrary.simpleMessage("Income"),
     "invalidEmail": MessageLookupByLibrary.simpleMessage(
       "The email address is invalid",
     ),
@@ -178,6 +180,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "remainingPercent": m0,
     "salary": MessageLookupByLibrary.simpleMessage("Salary"),
+    "saveTransaction": MessageLookupByLibrary.simpleMessage("Save Transaction"),
     "seeAll": MessageLookupByLibrary.simpleMessage("See All"),
     "shopping": MessageLookupByLibrary.simpleMessage("Shopping"),
     "signupSubtitle": MessageLookupByLibrary.simpleMessage(

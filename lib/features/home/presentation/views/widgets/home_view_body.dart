@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hesba/Core/constants/app_assets.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
-import 'package:hesba/Core/routes/app_routes.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/widgets/section_header.dart';
 import 'package:hesba/features/home/data/category_model.dart';
 import 'package:hesba/features/home/data/transaction_model.dart';
+import 'package:hesba/features/home/presentation/views/widgets/empty_transactions_view.dart';
 import 'package:hesba/features/home/presentation/views/widgets/home_category_list.dart';
 import 'package:hesba/features/home/presentation/views/widgets/month_selector.dart';
 import 'package:hesba/features/home/presentation/views/widgets/summary_card.dart';
@@ -52,20 +52,24 @@ class HomeViewBody extends StatelessWidget {
                   title: context.l10n.latestTransactions,
                   actionText: context.l10n.seeAll,
                   onActionTap: () {
-                    GoRouter.of(context).push(AppRoutes.transactionView);
+                    StatefulNavigationShell.of(context).goBranch(1);
                   },
                 ),
                 AppGap.vMd,
               ],
             ),
           ),
-          SliverList.builder(
-            itemCount: transactions.length,
-            itemBuilder: (context, index) {
-              return TransactionItem(transactionModel: transactions[index]);
-            },
-          ),
-          SliverToBoxAdapter(child: AppGap.vLg),
+          transactions.isEmpty
+              ? SliverToBoxAdapter(child: EmptyTransactionsView())
+              : SliverList.builder(
+                  itemCount: transactions.length,
+                  itemBuilder: (context, index) {
+                    return TransactionItem(
+                      transactionModel: transactions[index],
+                    );
+                  },
+                ),
+          SliverToBoxAdapter(child: AppGap.vXl),
         ],
       ),
     );
@@ -73,33 +77,33 @@ class HomeViewBody extends StatelessWidget {
 }
 
 List<TransactionModel> transactions = [
-  // TransactionModel(
-  //   imageLight: AppAssets.foodLight,
-  //   imageDark: AppAssets.foodDark,
-  //   title: S.current.foodAndDrinks,
-  //   subtitle: 'غداء عمل مطعم الفيروز',
-  //   amount: '85 ج.م',
-  //   time: '02:30 م',
-  //   type: TransactionType.expense,
-  // ),
-  // TransactionModel(
-  //   imageLight: AppAssets.transportLight,
-  //   imageDark: AppAssets.transportDark,
-  //   title: S.current.transportation,
-  //   subtitle: 'أوبر إلى المكتب',
-  //   amount: '55 ج.م',
-  //   time: '03:30 م',
-  //   type: TransactionType.expense,
-  // ),
-  // TransactionModel(
-  //   imageLight: AppAssets.transportLight,
-  //   imageDark: AppAssets.transportDark,
-  //   title: S.current.transportation,
-  //   subtitle: 'أوبر إلى المكتب',
-  //   amount: '55 ج.م',
-  //   time: '03:30 م',
-  //   type: TransactionType.income,
-  // ),
+  TransactionModel(
+    imageLight: AppAssets.foodLight,
+    imageDark: AppAssets.foodDark,
+    title: S.current.foodAndDrinks,
+    subtitle: 'غداء عمل مطعم الفيروز',
+    amount: '85 ج.م',
+    time: '02:30 م',
+    type: TransactionType.expense,
+  ),
+  TransactionModel(
+    imageLight: AppAssets.transportLight,
+    imageDark: AppAssets.transportDark,
+    title: S.current.transportation,
+    subtitle: 'أوبر إلى المكتب',
+    amount: '55 ج.م',
+    time: '03:30 م',
+    type: TransactionType.expense,
+  ),
+  TransactionModel(
+    imageLight: AppAssets.transportLight,
+    imageDark: AppAssets.transportDark,
+    title: S.current.transportation,
+    subtitle: 'أوبر إلى المكتب',
+    amount: '55 ج.م',
+    time: '03:30 م',
+    type: TransactionType.income,
+  ),
 ];
 List<CategoryModel> categories = [
   CategoryModel(

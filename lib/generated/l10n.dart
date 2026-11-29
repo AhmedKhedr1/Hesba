@@ -874,6 +874,26 @@ class S {
       args: [],
     );
   }
+
+  /// `Save Transaction`
+  String get saveTransaction {
+    return Intl.message(
+      'Save Transaction',
+      name: 'saveTransaction',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Income`
+  String get income {
+    return Intl.message('Income', name: 'income', desc: '', args: []);
+  }
+
+  /// `Expense`
+  String get expense {
+    return Intl.message('Expense', name: 'expense', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

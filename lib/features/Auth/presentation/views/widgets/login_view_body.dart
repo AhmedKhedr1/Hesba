@@ -47,7 +47,7 @@ class _LoginViewBodyState extends ConsumerState<LoginViewBody> {
           SnackBarHelper.show(context, errMessage);
         case LoginSuccess():
           SnackBarHelper.show(context, context.l10n.loginSuccessfully);
-          GoRouter.of(context).go(AppRoutes.homeView);
+         
         case LoginInitial():
         case LoginLoading():
           break;

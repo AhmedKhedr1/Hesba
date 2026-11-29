@@ -1,12 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:go_router/go_router.dart';
 import 'package:hesba/Core/constants/app_assets.dart';
 import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
 import 'package:hesba/Core/helpers/snack_bar_helper.dart';
-import 'package:hesba/Core/routes/app_routes.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
 import 'package:hesba/Core/widgets/app_loader.dart';
@@ -30,7 +28,7 @@ class _GoogleSignInButtonState extends ConsumerState<GoogleSignInButton> {
           SnackBarHelper.show(context, errMessage);
         case GoogleSignInSuccess():
           SnackBarHelper.show(context, context.l10n.loginSuccessfully);
-          GoRouter.of(context).go(AppRoutes.homeView);
+
         case GoogleSignInInitial():
         case GoogleSignInLoading():
           break;

@@ -108,6 +108,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "enterEmail": MessageLookupByLibrary.simpleMessage("أدخل بريدك الإلكتروني"),
     "enterFullName": MessageLookupByLibrary.simpleMessage("أدخل اسمك الكامل"),
     "entertainment": MessageLookupByLibrary.simpleMessage("ترفيه"),
+    "expense": MessageLookupByLibrary.simpleMessage("مصروف"),
     "foodAndDrinks": MessageLookupByLibrary.simpleMessage("أكل وشرب"),
     "forgotPassword": MessageLookupByLibrary.simpleMessage(
       "نسيت كلمة المرور ؟",
@@ -119,6 +120,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "health": MessageLookupByLibrary.simpleMessage("صحة"),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
     "iAgreeTo": MessageLookupByLibrary.simpleMessage("أوافق على"),
+    "income": MessageLookupByLibrary.simpleMessage("دخل"),
     "invalidEmail": MessageLookupByLibrary.simpleMessage(
       "البريد الإلكتروني غير صحيح",
     ),
@@ -168,6 +170,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "remainingBalance": MessageLookupByLibrary.simpleMessage("الرصيد المتبقي"),
     "remainingPercent": m0,
     "salary": MessageLookupByLibrary.simpleMessage("مرتب"),
+    "saveTransaction": MessageLookupByLibrary.simpleMessage("حفظ العملية"),
     "seeAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
     "shopping": MessageLookupByLibrary.simpleMessage("تسوق"),
     "signupSubtitle": MessageLookupByLibrary.simpleMessage(

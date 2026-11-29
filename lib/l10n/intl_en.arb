@@ -95,6 +95,9 @@
   "account": "My Account",
    "noTransactionsThisMonth": "No transactions this month",
   "addFirstTransactionHint": "Tap + to add your first transaction",
-  "addTransaction": "Add Transaction"
+  "addTransaction": "Add Transaction",
+  "saveTransaction": "Save Transaction",
+    "income": "Income",
+  "expense": "Expense"
 
 }
