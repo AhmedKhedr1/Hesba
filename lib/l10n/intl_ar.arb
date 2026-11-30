@@ -98,6 +98,20 @@
   "addTransaction": "إضافة عملية",
   "saveTransaction": "حفظ العملية",
     "income": "دخل",
-  "expense": "مصروف"
+  "expense": "مصروف",
+  "backspace": "مسح",
+"category": "الفئة",
+"date": "التاريخ",
+"addNoteHint": "إضافة ملاحظة (اختياري)...",
+"today": "اليوم",
+"yesterday": "أمس",
+"categoryFood": "أكل وشرب",
+"categoryTransport": "مواصلات",
+"categoryBills": "فواتير",
+"categoryShopping": "تسوق",
+"categoryHealth": "صحة",
+"categoryEntertainment": "ترفيه",
+"categoryEducation": "تعليم",
+"categoryOther": "أخرى"
 
 }

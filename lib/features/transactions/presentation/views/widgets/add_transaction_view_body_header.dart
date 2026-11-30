@@ -3,7 +3,7 @@ import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
-import 'package:hesba/features/home/data/transaction_model.dart';
+import 'package:hesba/features/transactions/data/models/transaction_model.dart';
 
 class AddTransactionViewBodyHeader extends StatelessWidget {
   const AddTransactionViewBodyHeader({

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:hesba/features/home/data/category_model.dart';
+import 'package:hesba/features/transactions/data/models/category_model.dart';
 import 'package:hesba/features/home/presentation/views/widgets/home_category_item.dart';
 
 class HomeCategoryList extends StatelessWidget {

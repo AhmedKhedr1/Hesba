@@ -4,13 +4,13 @@ import 'package:hesba/Core/constants/app_assets.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/widgets/section_header.dart';
-import 'package:hesba/features/home/data/category_model.dart';
-import 'package:hesba/features/home/data/transaction_model.dart';
-import 'package:hesba/features/home/presentation/views/widgets/empty_transactions_view.dart';
+import 'package:hesba/features/transactions/data/models/category_model.dart';
+import 'package:hesba/features/transactions/data/models/transaction_model.dart';
+import 'package:hesba/features/transactions/presentation/views/widgets/empty_transactions_view.dart';
 import 'package:hesba/features/home/presentation/views/widgets/home_category_list.dart';
 import 'package:hesba/features/home/presentation/views/widgets/month_selector.dart';
 import 'package:hesba/features/home/presentation/views/widgets/summary_card.dart';
-import 'package:hesba/features/home/presentation/views/widgets/transaction_item.dart';
+import 'package:hesba/features/transactions/presentation/views/widgets/transaction_item.dart';
 import 'package:hesba/generated/l10n.dart';
 
 class HomeViewBody extends StatelessWidget {
@@ -107,12 +107,15 @@ List<TransactionModel> transactions = [
 ];
 List<CategoryModel> categories = [
   CategoryModel(
+    categoryId: '1',
     title: S.current.foodAndDrinks,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.foodLight,
     imageDark: AppAssets.foodDark,
   ),
   CategoryModel(
+    categoryId: '2',
+
     title: S.current.transportation,
     totalAmount: '450 ج.م',
     imageLight: AppAssets.transportLight,
@@ -120,36 +123,42 @@ List<CategoryModel> categories = [
   ),
 
   CategoryModel(
+    categoryId: '3',
     title: S.current.bills,
     totalAmount: '800 ج.م',
     imageLight: AppAssets.invoicesLight,
     imageDark: AppAssets.invoicesDark,
   ),
   CategoryModel(
+    categoryId: '4',
     title: S.current.shopping,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.shoppingLight,
     imageDark: AppAssets.shoppingDark,
   ),
   CategoryModel(
+    categoryId: '5',
     title: S.current.health,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.healthLight,
     imageDark: AppAssets.healthDark,
   ),
   CategoryModel(
+    categoryId: '6',
     title: S.current.entertainment,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.entertainmentLight,
     imageDark: AppAssets.entertainmentDark,
   ),
   CategoryModel(
+    categoryId: '7',
     title: S.current.education,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.educationLight,
     imageDark: AppAssets.educationDark,
   ),
   CategoryModel(
+    categoryId: '8',
     title: S.current.other,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.otherLight,

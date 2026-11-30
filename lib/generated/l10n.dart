@@ -894,6 +894,106 @@ class S {
   String get expense {
     return Intl.message('Expense', name: 'expense', desc: '', args: []);
   }
+
+  /// `Delete`
+  String get backspace {
+    return Intl.message('Delete', name: 'backspace', desc: '', args: []);
+  }
+
+  /// `Category`
+  String get category {
+    return Intl.message('Category', name: 'category', desc: '', args: []);
+  }
+
+  /// `Date`
+  String get date {
+    return Intl.message('Date', name: 'date', desc: '', args: []);
+  }
+
+  /// `Add a note (optional)...`
+  String get addNoteHint {
+    return Intl.message(
+      'Add a note (optional)...',
+      name: 'addNoteHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Today`
+  String get today {
+    return Intl.message('Today', name: 'today', desc: '', args: []);
+  }
+
+  /// `Yesterday`
+  String get yesterday {
+    return Intl.message('Yesterday', name: 'yesterday', desc: '', args: []);
+  }
+
+  /// `Food & drinks`
+  String get categoryFood {
+    return Intl.message(
+      'Food & drinks',
+      name: 'categoryFood',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Transport`
+  String get categoryTransport {
+    return Intl.message(
+      'Transport',
+      name: 'categoryTransport',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Bills`
+  String get categoryBills {
+    return Intl.message('Bills', name: 'categoryBills', desc: '', args: []);
+  }
+
+  /// `Shopping`
+  String get categoryShopping {
+    return Intl.message(
+      'Shopping',
+      name: 'categoryShopping',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Health`
+  String get categoryHealth {
+    return Intl.message('Health', name: 'categoryHealth', desc: '', args: []);
+  }
+
+  /// `Entertainment`
+  String get categoryEntertainment {
+    return Intl.message(
+      'Entertainment',
+      name: 'categoryEntertainment',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Education`
+  String get categoryEducation {
+    return Intl.message(
+      'Education',
+      name: 'categoryEducation',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Other`
+  String get categoryOther {
+    return Intl.message('Other', name: 'categoryOther', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

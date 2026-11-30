@@ -16,5 +16,5 @@ void main() async {
   await Prefs.init();
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   await GoogleSignIn.instance.initialize(serverClientId: kServerClientId);
-  runApp(ProviderScope(child: const Hesba()));
+  runApp(ProviderScope(child: Hesba()));
 }

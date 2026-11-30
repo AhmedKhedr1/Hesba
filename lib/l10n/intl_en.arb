@@ -98,6 +98,20 @@
   "addTransaction": "Add Transaction",
   "saveTransaction": "Save Transaction",
     "income": "Income",
-  "expense": "Expense"
+  "expense": "Expense",
+  "backspace": "Delete",
+"category": "Category",
+"date": "Date",
+"addNoteHint": "Add a note (optional)...",
+"today": "Today",
+"yesterday": "Yesterday",
+"categoryFood": "Food & drinks",
+"categoryTransport": "Transport",
+"categoryBills": "Bills",
+"categoryShopping": "Shopping",
+"categoryHealth": "Health",
+"categoryEntertainment": "Entertainment",
+"categoryEducation": "Education",
+"categoryOther": "Other"
 
 }

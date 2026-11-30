@@ -4,7 +4,7 @@ import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
 import 'package:hesba/Core/widgets/themed_svg_icon.dart';
-import 'package:hesba/features/home/data/transaction_model.dart';
+import 'package:hesba/features/transactions/data/models/transaction_model.dart';
 
 class TransactionItem extends StatelessWidget {
   const new({super.key, required this._transactionModel});

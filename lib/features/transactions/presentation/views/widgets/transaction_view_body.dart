@@ -2,12 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
-import 'package:hesba/features/home/presentation/views/widgets/empty_transactions_view.dart';
+import 'package:hesba/features/transactions/presentation/views/widgets/empty_transactions_view.dart';
 import 'package:hesba/features/home/presentation/views/widgets/home_view_body.dart';
-import 'package:hesba/features/home/presentation/views/widgets/income_expense_overview.dart';
+import 'package:hesba/features/transactions/presentation/views/widgets/income_expense_overview.dart';
 import 'package:hesba/features/home/presentation/views/widgets/month_selector.dart';
-import 'package:hesba/features/home/presentation/views/widgets/transaction_category_filter.dart';
-import 'package:hesba/features/home/presentation/views/widgets/transaction_item.dart';
+import 'package:hesba/features/transactions/presentation/views/widgets/transaction_category_filter.dart';
+import 'package:hesba/features/transactions/presentation/views/widgets/transaction_item.dart';
 
 class TransactionViewBody extends StatelessWidget {
   const new({super.key});

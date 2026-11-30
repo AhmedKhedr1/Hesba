@@ -46,6 +46,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "addFirstTransactionHint": MessageLookupByLibrary.simpleMessage(
       "اضغط + لإضافة أول عملية",
     ),
+    "addNoteHint": MessageLookupByLibrary.simpleMessage(
+      "إضافة ملاحظة (اختياري)...",
+    ),
     "addTransaction": MessageLookupByLibrary.simpleMessage("إضافة عملية"),
     "agreeToTerms": MessageLookupByLibrary.simpleMessage(
       "أوافق على سياسة الخصوصية والشروط",
@@ -58,8 +61,18 @@ class MessageLookup extends MessageLookupByLibrary {
       "يُتاح التطبيق للاستخدام الشخصي غير التجاري لإدارة وتتبع النفقات اليومية، ويحظر استخدامه في أي أنشطة غير مشروعة أو محاولة تعطيل خوادمه وأنظمته.",
     ),
     "appUsageTitle": MessageLookupByLibrary.simpleMessage("استخدام التطبيق"),
+    "backspace": MessageLookupByLibrary.simpleMessage("مسح"),
     "bills": MessageLookupByLibrary.simpleMessage("فواتير"),
     "categories": MessageLookupByLibrary.simpleMessage("الفئات"),
+    "category": MessageLookupByLibrary.simpleMessage("الفئة"),
+    "categoryBills": MessageLookupByLibrary.simpleMessage("فواتير"),
+    "categoryEducation": MessageLookupByLibrary.simpleMessage("تعليم"),
+    "categoryEntertainment": MessageLookupByLibrary.simpleMessage("ترفيه"),
+    "categoryFood": MessageLookupByLibrary.simpleMessage("أكل وشرب"),
+    "categoryHealth": MessageLookupByLibrary.simpleMessage("صحة"),
+    "categoryOther": MessageLookupByLibrary.simpleMessage("أخرى"),
+    "categoryShopping": MessageLookupByLibrary.simpleMessage("تسوق"),
+    "categoryTransport": MessageLookupByLibrary.simpleMessage("مواصلات"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage(
       "تأكيد كلمة المرور",
     ),
@@ -93,6 +106,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "نستخدم البيانات لتوفير خدمات إدارة وتتبع المصروفات وتحسين أداء التطبيق.",
     ),
     "dataUsageTitle": MessageLookupByLibrary.simpleMessage("استخدام البيانات"),
+    "date": MessageLookupByLibrary.simpleMessage("التاريخ"),
     "dontHaveAccount": MessageLookupByLibrary.simpleMessage("ليس لديك حساب ؟"),
     "education": MessageLookupByLibrary.simpleMessage("تعليم"),
     "email": MessageLookupByLibrary.simpleMessage("البريد الإلكتروني"),
@@ -188,6 +202,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "termsAndConditions": MessageLookupByLibrary.simpleMessage(
       "الشروط والأحكام",
     ),
+    "today": MessageLookupByLibrary.simpleMessage("اليوم"),
     "totalExpenses": MessageLookupByLibrary.simpleMessage("المصروفات"),
     "totalIncome": MessageLookupByLibrary.simpleMessage("إجمالي الدخل"),
     "transactions": MessageLookupByLibrary.simpleMessage("العمليات"),
@@ -211,5 +226,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "wrongPassword": MessageLookupByLibrary.simpleMessage(
       "كلمة المرور غير صحيحة",
     ),
+    "yesterday": MessageLookupByLibrary.simpleMessage("أمس"),
   };
 }

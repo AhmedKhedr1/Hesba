@@ -46,6 +46,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "addFirstTransactionHint": MessageLookupByLibrary.simpleMessage(
       "Tap + to add your first transaction",
     ),
+    "addNoteHint": MessageLookupByLibrary.simpleMessage(
+      "Add a note (optional)...",
+    ),
     "addTransaction": MessageLookupByLibrary.simpleMessage("Add Transaction"),
     "agreeToTerms": MessageLookupByLibrary.simpleMessage(
       "I agree to the Privacy Policy and Terms",
@@ -58,8 +61,20 @@ class MessageLookup extends MessageLookupByLibrary {
       "The application is available for personal, non-commercial use to manage and track daily expenses. It is prohibited to use it for any unlawful activities or attempt to disrupt its servers or systems.",
     ),
     "appUsageTitle": MessageLookupByLibrary.simpleMessage("Application Usage"),
+    "backspace": MessageLookupByLibrary.simpleMessage("Delete"),
     "bills": MessageLookupByLibrary.simpleMessage("Bills"),
     "categories": MessageLookupByLibrary.simpleMessage("Categories"),
+    "category": MessageLookupByLibrary.simpleMessage("Category"),
+    "categoryBills": MessageLookupByLibrary.simpleMessage("Bills"),
+    "categoryEducation": MessageLookupByLibrary.simpleMessage("Education"),
+    "categoryEntertainment": MessageLookupByLibrary.simpleMessage(
+      "Entertainment",
+    ),
+    "categoryFood": MessageLookupByLibrary.simpleMessage("Food & drinks"),
+    "categoryHealth": MessageLookupByLibrary.simpleMessage("Health"),
+    "categoryOther": MessageLookupByLibrary.simpleMessage("Other"),
+    "categoryShopping": MessageLookupByLibrary.simpleMessage("Shopping"),
+    "categoryTransport": MessageLookupByLibrary.simpleMessage("Transport"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
     "confirmPasswordRequired": MessageLookupByLibrary.simpleMessage(
       "Please confirm your password",
@@ -95,6 +110,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "We use data to provide expense management and tracking services and improve application performance.",
     ),
     "dataUsageTitle": MessageLookupByLibrary.simpleMessage("Data Usage"),
+    "date": MessageLookupByLibrary.simpleMessage("Date"),
     "dontHaveAccount": MessageLookupByLibrary.simpleMessage(
       "Don\'t have an account ?",
     ),
@@ -198,6 +214,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Acceptance of Terms",
     ),
     "termsAndConditions": MessageLookupByLibrary.simpleMessage("Terms"),
+    "today": MessageLookupByLibrary.simpleMessage("Today"),
     "totalExpenses": MessageLookupByLibrary.simpleMessage("Expenses"),
     "totalIncome": MessageLookupByLibrary.simpleMessage("Total income"),
     "transactions": MessageLookupByLibrary.simpleMessage("Transactions"),
@@ -221,5 +238,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "wrongPassword": MessageLookupByLibrary.simpleMessage(
       "The password is incorrect",
     ),
+    "yesterday": MessageLookupByLibrary.simpleMessage("Yesterday"),
   };
 }
