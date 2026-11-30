@@ -56,7 +56,6 @@ class _SignUpViewBodyState extends ConsumerState<SignUpViewBody> {
           SnackBarHelper.show(context, errMessage);
         case SignUpSuccess():
           SnackBarHelper.show(context, context.l10n.accountCreatedSuccessfully);
-          GoRouter.of(context).go(AppRoutes.login);
         case SignUpInitial():
         case SignUpLoading():
           break;

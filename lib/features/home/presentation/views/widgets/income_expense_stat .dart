@@ -1,10 +1,7 @@
-// المسار: lib/features/home/presentation/views/widgets/income_expense_stat.dart
-
 import 'package:flutter/material.dart';
 import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
-
 
 class IncomeExpenseStat extends StatelessWidget {
   const IncomeExpenseStat({

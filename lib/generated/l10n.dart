@@ -705,9 +705,19 @@ class S {
     );
   }
 
-  /// `Food`
-  String get food {
-    return Intl.message('Food', name: 'food', desc: '', args: []);
+  /// `Food & Drinks`
+  String get foodAndDrinks {
+    return Intl.message(
+      'Food & Drinks',
+      name: 'foodAndDrinks',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Bills`
+  String get bills {
+    return Intl.message('Bills', name: 'bills', desc: '', args: []);
   }
 
   /// `Transportation`
@@ -720,9 +730,34 @@ class S {
     );
   }
 
-  /// `Bills`
-  String get bills {
-    return Intl.message('Bills', name: 'bills', desc: '', args: []);
+  /// `Shopping`
+  String get shopping {
+    return Intl.message('Shopping', name: 'shopping', desc: '', args: []);
+  }
+
+  /// `Health`
+  String get health {
+    return Intl.message('Health', name: 'health', desc: '', args: []);
+  }
+
+  /// `Entertainment`
+  String get entertainment {
+    return Intl.message(
+      'Entertainment',
+      name: 'entertainment',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Education`
+  String get education {
+    return Intl.message('Education', name: 'education', desc: '', args: []);
+  }
+
+  /// `Other`
+  String get other {
+    return Intl.message('Other', name: 'other', desc: '', args: []);
   }
 
   /// `Salary`
@@ -780,6 +815,211 @@ class S {
     return Intl.message(
       'Updated Just Now',
       name: 'updatedJustNow',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Home`
+  String get home {
+    return Intl.message('Home', name: 'home', desc: '', args: []);
+  }
+
+  /// `Transactions`
+  String get transactions {
+    return Intl.message(
+      'Transactions',
+      name: 'transactions',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Statistics`
+  String get statistics {
+    return Intl.message('Statistics', name: 'statistics', desc: '', args: []);
+  }
+
+  /// `My Account`
+  String get account {
+    return Intl.message('My Account', name: 'account', desc: '', args: []);
+  }
+
+  /// `No transactions this month`
+  String get noTransactionsThisMonth {
+    return Intl.message(
+      'No transactions this month',
+      name: 'noTransactionsThisMonth',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Tap + to add your first transaction`
+  String get addFirstTransactionHint {
+    return Intl.message(
+      'Tap + to add your first transaction',
+      name: 'addFirstTransactionHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Add Transaction`
+  String get addTransaction {
+    return Intl.message(
+      'Add Transaction',
+      name: 'addTransaction',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Save Transaction`
+  String get saveTransaction {
+    return Intl.message(
+      'Save Transaction',
+      name: 'saveTransaction',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Income`
+  String get income {
+    return Intl.message('Income', name: 'income', desc: '', args: []);
+  }
+
+  /// `Expense`
+  String get expense {
+    return Intl.message('Expense', name: 'expense', desc: '', args: []);
+  }
+
+  /// `Delete`
+  String get backspace {
+    return Intl.message('Delete', name: 'backspace', desc: '', args: []);
+  }
+
+  /// `Category`
+  String get category {
+    return Intl.message('Category', name: 'category', desc: '', args: []);
+  }
+
+  /// `Date`
+  String get date {
+    return Intl.message('Date', name: 'date', desc: '', args: []);
+  }
+
+  /// `Add a note (optional)...`
+  String get addNoteHint {
+    return Intl.message(
+      'Add a note (optional)...',
+      name: 'addNoteHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Today`
+  String get today {
+    return Intl.message('Today', name: 'today', desc: '', args: []);
+  }
+
+  /// `Yesterday`
+  String get yesterday {
+    return Intl.message('Yesterday', name: 'yesterday', desc: '', args: []);
+  }
+
+  /// `Food & drinks`
+  String get categoryFood {
+    return Intl.message(
+      'Food & drinks',
+      name: 'categoryFood',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Transport`
+  String get categoryTransport {
+    return Intl.message(
+      'Transport',
+      name: 'categoryTransport',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Bills`
+  String get categoryBills {
+    return Intl.message('Bills', name: 'categoryBills', desc: '', args: []);
+  }
+
+  /// `Shopping`
+  String get categoryShopping {
+    return Intl.message(
+      'Shopping',
+      name: 'categoryShopping',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Health`
+  String get categoryHealth {
+    return Intl.message('Health', name: 'categoryHealth', desc: '', args: []);
+  }
+
+  /// `Entertainment`
+  String get categoryEntertainment {
+    return Intl.message(
+      'Entertainment',
+      name: 'categoryEntertainment',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Education`
+  String get categoryEducation {
+    return Intl.message(
+      'Education',
+      name: 'categoryEducation',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Other`
+  String get categoryOther {
+    return Intl.message('Other', name: 'categoryOther', desc: '', args: []);
+  }
+
+  /// `No New Notifications`
+  String get noNewNotifications {
+    return Intl.message(
+      'No New Notifications',
+      name: 'noNewNotifications',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `We'll notify you as soon as new alerts or financial summaries arrive.`
+  String get noNewNotificationsHint {
+    return Intl.message(
+      'We\'ll notify you as soon as new alerts or financial summaries arrive.',
+      name: 'noNewNotificationsHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Notifications`
+  String get notifications {
+    return Intl.message(
+      'Notifications',
+      name: 'notifications',
       desc: '',
       args: [],
     );

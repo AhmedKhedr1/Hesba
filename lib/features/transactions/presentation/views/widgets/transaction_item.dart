@@ -4,7 +4,7 @@ import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
 import 'package:hesba/Core/widgets/themed_svg_icon.dart';
-import 'package:hesba/features/home/data/transaction_model.dart';
+import 'package:hesba/features/transactions/data/models/transaction_model.dart';
 
 class TransactionItem extends StatelessWidget {
   const new({super.key, required this._transactionModel});
@@ -35,13 +35,19 @@ class TransactionItem extends StatelessWidget {
                 color: context.colors.primary.withValues(alpha: 0.2),
                 width: AppBorderWidth.thin,
               ),
-              color: context.colors.primary.withValues(alpha: 0.1),
+              color: _transactionModel.type == TransactionType.income
+                  ? context.colors.income.withValues(alpha: 0.1)
+                  : context.colors.primary.withValues(alpha: 0.1),
+
               shape: BoxShape.circle,
             ),
             child: ThemedSvgIcon(
               lightIcon: _transactionModel.imageLight,
               darkIcon: _transactionModel.imageDark,
               fit: BoxFit.scaleDown,
+              color: _transactionModel.type == TransactionType.income
+                  ? context.colors.income
+                  : context.colors.primary,
             ),
           ),
           AppGap.hSm,

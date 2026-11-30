@@ -4,9 +4,9 @@ import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
 import 'package:hesba/Core/widgets/themed_svg_icon.dart';
-import 'package:hesba/features/home/data/category_model.dart';
+import 'package:hesba/features/transactions/data/models/category_model.dart';
 
-class CategoryItem extends StatelessWidget {
+class HomeCategoryItem extends StatelessWidget {
   const new({super.key, required this._categoryModel});
   final CategoryModel _categoryModel;
   @override
@@ -41,6 +41,7 @@ class CategoryItem extends StatelessWidget {
               lightIcon: _categoryModel.imageLight,
               darkIcon: _categoryModel.imageDark,
               fit: BoxFit.scaleDown,
+              color: context.colors.primary,
             ),
           ),
           AppGap.vSm,

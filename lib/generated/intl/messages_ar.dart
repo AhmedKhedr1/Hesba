@@ -27,6 +27,7 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "Or": MessageLookupByLibrary.simpleMessage("أو"),
+    "account": MessageLookupByLibrary.simpleMessage("حسابي"),
     "accountCreatedSuccessfully": MessageLookupByLibrary.simpleMessage(
       "تم إنشاء الحساب بنجاح",
     ),
@@ -42,6 +43,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "accountResponsibilityTitle": MessageLookupByLibrary.simpleMessage(
       "الحساب والمسؤولية عنه",
     ),
+    "addFirstTransactionHint": MessageLookupByLibrary.simpleMessage(
+      "اضغط + لإضافة أول عملية",
+    ),
+    "addNoteHint": MessageLookupByLibrary.simpleMessage(
+      "إضافة ملاحظة (اختياري)...",
+    ),
+    "addTransaction": MessageLookupByLibrary.simpleMessage("إضافة عملية"),
     "agreeToTerms": MessageLookupByLibrary.simpleMessage(
       "أوافق على سياسة الخصوصية والشروط",
     ),
@@ -53,8 +61,18 @@ class MessageLookup extends MessageLookupByLibrary {
       "يُتاح التطبيق للاستخدام الشخصي غير التجاري لإدارة وتتبع النفقات اليومية، ويحظر استخدامه في أي أنشطة غير مشروعة أو محاولة تعطيل خوادمه وأنظمته.",
     ),
     "appUsageTitle": MessageLookupByLibrary.simpleMessage("استخدام التطبيق"),
+    "backspace": MessageLookupByLibrary.simpleMessage("مسح"),
     "bills": MessageLookupByLibrary.simpleMessage("فواتير"),
     "categories": MessageLookupByLibrary.simpleMessage("الفئات"),
+    "category": MessageLookupByLibrary.simpleMessage("الفئة"),
+    "categoryBills": MessageLookupByLibrary.simpleMessage("فواتير"),
+    "categoryEducation": MessageLookupByLibrary.simpleMessage("تعليم"),
+    "categoryEntertainment": MessageLookupByLibrary.simpleMessage("ترفيه"),
+    "categoryFood": MessageLookupByLibrary.simpleMessage("أكل وشرب"),
+    "categoryHealth": MessageLookupByLibrary.simpleMessage("صحة"),
+    "categoryOther": MessageLookupByLibrary.simpleMessage("أخرى"),
+    "categoryShopping": MessageLookupByLibrary.simpleMessage("تسوق"),
+    "categoryTransport": MessageLookupByLibrary.simpleMessage("مواصلات"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage(
       "تأكيد كلمة المرور",
     ),
@@ -88,7 +106,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "نستخدم البيانات لتوفير خدمات إدارة وتتبع المصروفات وتحسين أداء التطبيق.",
     ),
     "dataUsageTitle": MessageLookupByLibrary.simpleMessage("استخدام البيانات"),
+    "date": MessageLookupByLibrary.simpleMessage("التاريخ"),
     "dontHaveAccount": MessageLookupByLibrary.simpleMessage("ليس لديك حساب ؟"),
+    "education": MessageLookupByLibrary.simpleMessage("تعليم"),
     "email": MessageLookupByLibrary.simpleMessage("البريد الإلكتروني"),
     "emailAlreadyInUse": MessageLookupByLibrary.simpleMessage(
       "هذا البريد الإلكتروني مستخدم بالفعل",
@@ -101,7 +121,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "enterEmail": MessageLookupByLibrary.simpleMessage("أدخل بريدك الإلكتروني"),
     "enterFullName": MessageLookupByLibrary.simpleMessage("أدخل اسمك الكامل"),
-    "food": MessageLookupByLibrary.simpleMessage("أكل"),
+    "entertainment": MessageLookupByLibrary.simpleMessage("ترفيه"),
+    "expense": MessageLookupByLibrary.simpleMessage("مصروف"),
+    "foodAndDrinks": MessageLookupByLibrary.simpleMessage("أكل وشرب"),
     "forgotPassword": MessageLookupByLibrary.simpleMessage(
       "نسيت كلمة المرور ؟",
     ),
@@ -109,7 +131,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "googleSignInCancelled": MessageLookupByLibrary.simpleMessage(
       "تم إلغاء تسجيل الدخول باستخدام Google",
     ),
+    "health": MessageLookupByLibrary.simpleMessage("صحة"),
+    "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
     "iAgreeTo": MessageLookupByLibrary.simpleMessage("أوافق على"),
+    "income": MessageLookupByLibrary.simpleMessage("دخل"),
     "invalidEmail": MessageLookupByLibrary.simpleMessage(
       "البريد الإلكتروني غير صحيح",
     ),
@@ -132,6 +157,17 @@ class MessageLookup extends MessageLookupByLibrary {
     "networkRequestFailed": MessageLookupByLibrary.simpleMessage(
       "فشل الاتصال بالشبكة، تحقق من اتصالك بالإنترنت وحاول مرة أخرى",
     ),
+    "noNewNotifications": MessageLookupByLibrary.simpleMessage(
+      "لا توجد إشعارات جديدة",
+    ),
+    "noNewNotificationsHint": MessageLookupByLibrary.simpleMessage(
+      "سنخبرك فور وصول أي تنبيهات أو ملخصات مالية جديدة",
+    ),
+    "noTransactionsThisMonth": MessageLookupByLibrary.simpleMessage(
+      "مفيش عمليات في الشهر ده",
+    ),
+    "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
+    "other": MessageLookupByLibrary.simpleMessage("أخرى"),
     "password": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
     "passwordInvalid": MessageLookupByLibrary.simpleMessage(
       "استخدم حرفًا كبيرًا (A)، وحرفًا صغيرًا (a)، ورمزًا خاصًا (@ أو #).",
@@ -155,7 +191,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "remainingBalance": MessageLookupByLibrary.simpleMessage("الرصيد المتبقي"),
     "remainingPercent": m0,
     "salary": MessageLookupByLibrary.simpleMessage("مرتب"),
+    "saveTransaction": MessageLookupByLibrary.simpleMessage("حفظ العملية"),
     "seeAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
+    "shopping": MessageLookupByLibrary.simpleMessage("تسوق"),
     "signupSubtitle": MessageLookupByLibrary.simpleMessage(
       "وابدأ بتسجيل مصاريفك في دقيقة",
     ),
@@ -163,6 +201,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "startTrackingExpenses": MessageLookupByLibrary.simpleMessage(
       "ابدأ بتسجيل مصاريفك في دقيقة واحدة",
     ),
+    "statistics": MessageLookupByLibrary.simpleMessage("الإحصائيات"),
     "termsAcceptanceDescription": MessageLookupByLibrary.simpleMessage(
       "يشكل دخولك إلى تطبيق حسبه أو استخدامه إقرارًا صريحًا وموافقة غير مشروطة على الالتزام بجميع بنود هذه الاتفاقية وسياسة الخصوصية التابعة لها.",
     ),
@@ -170,8 +209,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "termsAndConditions": MessageLookupByLibrary.simpleMessage(
       "الشروط والأحكام",
     ),
+    "today": MessageLookupByLibrary.simpleMessage("اليوم"),
     "totalExpenses": MessageLookupByLibrary.simpleMessage("المصروفات"),
     "totalIncome": MessageLookupByLibrary.simpleMessage("إجمالي الدخل"),
+    "transactions": MessageLookupByLibrary.simpleMessage("العمليات"),
     "transportation": MessageLookupByLibrary.simpleMessage("مواصلات"),
     "unknownError": MessageLookupByLibrary.simpleMessage(
       "حدث خطأ غير متوقع، يرجى المحاولة مرة أخرى",
@@ -192,5 +233,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "wrongPassword": MessageLookupByLibrary.simpleMessage(
       "كلمة المرور غير صحيحة",
     ),
+    "yesterday": MessageLookupByLibrary.simpleMessage("أمس"),
   };
 }

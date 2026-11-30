@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:hesba/features/home/data/category_model.dart';
-import 'package:hesba/features/home/presentation/views/widgets/category_item.dart';
+import 'package:hesba/features/transactions/data/models/category_model.dart';
+import 'package:hesba/features/home/presentation/views/widgets/home_category_item.dart';
 
-class CategoriesListView extends StatelessWidget {
-  const CategoriesListView({super.key, required this.categories});
+class HomeCategoryList extends StatelessWidget {
+  const HomeCategoryList({super.key, required this.categories});
   final List<CategoryModel> categories;
   @override
   Widget build(BuildContext context) {
@@ -14,7 +14,7 @@ class CategoriesListView extends StatelessWidget {
         itemCount: categories.length,
 
         itemBuilder: (context, index) {
-          return CategoryItem(categoryModel: categories[index]);
+          return HomeCategoryItem(categoryModel: categories[index]);
         },
       ),
     );

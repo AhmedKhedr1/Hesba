@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 
@@ -10,6 +9,7 @@ class ThemedSvgIcon extends StatelessWidget {
     this.width,
     this.height,
     this.fit = BoxFit.contain,
+    this.color,
   });
 
   final String lightIcon;
@@ -17,6 +17,7 @@ class ThemedSvgIcon extends StatelessWidget {
   final double? width;
   final double? height;
   final BoxFit fit;
+  final Color? color;
 
   @override
   Widget build(BuildContext context) {
@@ -24,6 +25,9 @@ class ThemedSvgIcon extends StatelessWidget {
 
     return SvgPicture.asset(
       isLight ? lightIcon : darkIcon,
+      colorFilter: color != null
+          ? ColorFilter.mode(color!, BlendMode.srcIn)
+          : null,
       width: width,
       height: height,
       fit: fit,
