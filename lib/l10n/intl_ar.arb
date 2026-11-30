@@ -112,6 +112,9 @@
 "categoryHealth": "صحة",
 "categoryEntertainment": "ترفيه",
 "categoryEducation": "تعليم",
-"categoryOther": "أخرى"
+"categoryOther": "أخرى",
+ "noNewNotifications": "لا توجد إشعارات جديدة",
+  "noNewNotificationsHint": "سنخبرك فور وصول أي تنبيهات أو ملخصات مالية جديدة",
+  "notifications": "الإشعارات"
 
 }

@@ -157,9 +157,16 @@ class MessageLookup extends MessageLookupByLibrary {
     "networkRequestFailed": MessageLookupByLibrary.simpleMessage(
       "فشل الاتصال بالشبكة، تحقق من اتصالك بالإنترنت وحاول مرة أخرى",
     ),
+    "noNewNotifications": MessageLookupByLibrary.simpleMessage(
+      "لا توجد إشعارات جديدة",
+    ),
+    "noNewNotificationsHint": MessageLookupByLibrary.simpleMessage(
+      "سنخبرك فور وصول أي تنبيهات أو ملخصات مالية جديدة",
+    ),
     "noTransactionsThisMonth": MessageLookupByLibrary.simpleMessage(
       "مفيش عمليات في الشهر ده",
     ),
+    "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
     "other": MessageLookupByLibrary.simpleMessage("أخرى"),
     "password": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
     "passwordInvalid": MessageLookupByLibrary.simpleMessage(

@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
+import 'package:go_router/go_router.dart';
 import 'package:hesba/Core/constants/app_assets.dart';
 import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
+import 'package:hesba/Core/routes/app_routes.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
 import 'package:hesba/Core/widgets/themed_svg_icon.dart';
@@ -53,7 +55,9 @@ class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {
             ),
             AppGap.hXs,
             GestureDetector(
-              onTap: () {},
+              onTap: () {
+                GoRouter.of(context).push(AppRoutes.notificationView);
+              },
               child: Container(
                 height: AppAvatarSize.medium,
                 width: AppAvatarSize.medium,

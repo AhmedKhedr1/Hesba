@@ -994,6 +994,36 @@ class S {
   String get categoryOther {
     return Intl.message('Other', name: 'categoryOther', desc: '', args: []);
   }
+
+  /// `No New Notifications`
+  String get noNewNotifications {
+    return Intl.message(
+      'No New Notifications',
+      name: 'noNewNotifications',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `We'll notify you as soon as new alerts or financial summaries arrive.`
+  String get noNewNotificationsHint {
+    return Intl.message(
+      'We\'ll notify you as soon as new alerts or financial summaries arrive.',
+      name: 'noNewNotificationsHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Notifications`
+  String get notifications {
+    return Intl.message(
+      'Notifications',
+      name: 'notifications',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {
