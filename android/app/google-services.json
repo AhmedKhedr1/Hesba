@@ -12,7 +12,20 @@
           "package_name": "com.example.hesba"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "560897284482-jijg5o1qg20fkckrrbrmtt0rfrdudrsu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hesba",
+            "certificate_hash": "39473ba5afe9abf5e5cabf7329d4706beeaa456f"
+          }
+        },
+        {
+          "client_id": "560897284482-0d286o6f8ski5mvpbq4qdfenfk6semav.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyDMmlI7EOLbuPNZ5JS0DI1C9Tsz4c0CaUU"
@@ -20,7 +33,19 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "560897284482-0d286o6f8ski5mvpbq4qdfenfk6semav.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "560897284482-th5o91kbba6bk3fko52m2sv849n9g93m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hesba"
+              }
+            }
+          ]
         }
       }
     }
