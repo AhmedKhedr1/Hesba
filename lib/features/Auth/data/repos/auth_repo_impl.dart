@@ -1,4 +1,6 @@
 import 'package:dartz/dartz.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/material.dart';
 import 'package:hesba/Core/errors/exceptions.dart';
 import 'package:hesba/Core/errors/failures.dart';
 import 'package:hesba/features/Auth/data/datasources/firebase_auth_service.dart';
@@ -49,20 +51,47 @@ class AuthRepoImpl implements AuthRepo {
     }
   }
 
+  // @override
+  // Future<Either<Failure, UserEntity>> signInWithGoogle() async {
+  //   try {
+  //     final user = await _service.signInWithGoogle();
+  //     return right(UserModel.fromFirebaseUser(user));
+  //   } on CancelledException {
+  //     return left(CancelledFailure(S.current.googleSignInCancelled));
+  //   } on CustomException catch (e) {
+  //     return left(ServerFailure(e.message));
+  //   } catch (_) {
+  //     return left(ServerFailure(S.current.unknownError));
+  //   }
+  // }
   @override
-  Future<Either<Failure, UserEntity>> signInWithGoogle() async {
-    try {
-      final user = await _service.signInWithGoogle();
-      return right(UserModel.fromFirebaseUser(user));
-    } on CancelledException {
-      return left(CancelledFailure(S.current.googleSignInCancelled));
-    } on CustomException catch (e) {
-      return left(ServerFailure(e.message));
-    } catch (_) {
-      return left(ServerFailure(S.current.unknownError));
-    }
-  }
+Future<Either<Failure, UserEntity>> signInWithGoogle() async {
+  try {
+    final user = await _service.signInWithGoogle();
 
+    return right(UserModel.fromFirebaseUser(user));
+  } on CancelledException {
+    return left(
+      CancelledFailure(S.current.googleSignInCancelled),
+    );
+  } on FirebaseAuthException catch (e, stackTrace) {
+    debugPrint('Repository FirebaseAuthException: $e');
+    debugPrintStack(stackTrace: stackTrace);
+
+    return left(ServerFailure(e.message ?? e.code));
+  } on CustomException catch (e, stackTrace) {
+    debugPrint('Repository CustomException: ${e.message}');
+    debugPrintStack(stackTrace: stackTrace);
+
+    return left(ServerFailure(e.message));
+  } catch (e, stackTrace) {
+    debugPrint('Repository Unknown Error: $e');
+    debugPrintStack(stackTrace: stackTrace);
+
+    return left(ServerFailure(e.toString()));
+  }
+}
+//
   @override
   Stream<UserEntity?> authStateChanges() => _service.authStateChanges().map(
     (user) => user == null ? null : UserModel.fromFirebaseUser(user),
