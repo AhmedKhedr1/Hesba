@@ -1,3 +1,4 @@
+
 name: Android Fastlane Firebase App Distribution Workflow
 
 on:
@@ -23,10 +24,38 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: 'stable'
-      
+
       - name: Get Flutter dependencies
         run: flutter pub get
-      
+
+      # Setup Android Release Signing
+      - name: Setup Android signing
+        shell: bash
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          set -e
+
+          : "${KEYSTORE_BASE64:?Missing ANDROID_KEYSTORE_BASE64}"
+          : "${STORE_PASSWORD:?Missing ANDROID_STORE_PASSWORD}"
+          : "${KEY_PASSWORD:?Missing ANDROID_KEY_PASSWORD}"
+          : "${KEY_ALIAS:?Missing ANDROID_KEY_ALIAS}"
+
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > upload-keystore.jks
+
+          cat > android/key.properties <<EOF
+          storePassword=$STORE_PASSWORD
+          keyPassword=$KEY_PASSWORD
+          keyAlias=$KEY_ALIAS
+          storeFile=../upload-keystore.jks
+          EOF
+
+          test -s upload-keystore.jks
+          echo "Android release signing is configured successfully."
+
       - name: setup ruby
         uses: ruby/setup-ruby@v1
         with:
@@ -34,7 +63,7 @@ jobs:
           bundler-cache: true
           working-directory: android
 
-      - name: Build and distribute App 
+      - name: Build and distribute App
         env:
           FIREBASE_APP_ID: ${{ secrets.FIREBASE_APP_ID }}
           FIREBASE_CLI_TOKEN: ${{ secrets.FIREBASE_CLI_TOKEN }}
