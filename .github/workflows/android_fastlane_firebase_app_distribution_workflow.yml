@@ -56,6 +56,22 @@ jobs:
           test -s upload-keystore.jks
           echo "Android release signing is configured successfully."
 
+      # Verify Android Release Signing
+      - name: Verify Android Keystore
+        shell: bash
+        env:
+          STORE_PASSWORD: ${{ secrets.ANDROID_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          set -e
+
+          keytool -list \
+            -keystore upload-keystore.jks \
+            -storepass "$STORE_PASSWORD" \
+            -alias "$KEY_ALIAS" > /dev/null
+
+          echo "Keystore verification successful."
+
       - name: setup ruby
         uses: ruby/setup-ruby@v1
         with:
