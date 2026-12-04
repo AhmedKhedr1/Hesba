@@ -1024,6 +1024,151 @@ class S {
       args: [],
     );
   }
+
+  /// `Log Out`
+  String get logout {
+    return Intl.message('Log Out', name: 'logout', desc: '', args: []);
+  }
+
+  /// `Delete Account`
+  String get deleteAccount {
+    return Intl.message(
+      'Delete Account',
+      name: 'deleteAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Contact Us`
+  String get contactUs {
+    return Intl.message('Contact Us', name: 'contactUs', desc: '', args: []);
+  }
+
+  /// `Change Password`
+  String get changePassword {
+    return Intl.message(
+      'Change Password',
+      name: 'changePassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Backup & Sync`
+  String get backupAndSync {
+    return Intl.message(
+      'Backup & Sync',
+      name: 'backupAndSync',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Manage Categories`
+  String get manageCategories {
+    return Intl.message(
+      'Manage Categories',
+      name: 'manageCategories',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Appearance`
+  String get theme {
+    return Intl.message('Appearance', name: 'theme', desc: '', args: []);
+  }
+
+  /// `Language`
+  String get language {
+    return Intl.message('Language', name: 'language', desc: '', args: []);
+  }
+
+  /// `About App`
+  String get aboutApp {
+    return Intl.message('About App', name: 'aboutApp', desc: '', args: []);
+  }
+
+  /// `Settings`
+  String get settings {
+    return Intl.message('Settings', name: 'settings', desc: '', args: []);
+  }
+
+  /// `Log Out`
+  String get logoutConfirmTitle {
+    return Intl.message(
+      'Log Out',
+      name: 'logoutConfirmTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Are you sure you want to log out?`
+  String get logoutConfirmMessage {
+    return Intl.message(
+      'Are you sure you want to log out?',
+      name: 'logoutConfirmMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Cancel`
+  String get cancel {
+    return Intl.message('Cancel', name: 'cancel', desc: '', args: []);
+  }
+
+  /// `Confirm`
+  String get confirm {
+    return Intl.message('Confirm', name: 'confirm', desc: '', args: []);
+  }
+
+  /// `System`
+  String get systemTheme {
+    return Intl.message('System', name: 'systemTheme', desc: '', args: []);
+  }
+
+  /// `Light`
+  String get lightTheme {
+    return Intl.message('Light', name: 'lightTheme', desc: '', args: []);
+  }
+
+  /// `Dark`
+  String get darkTheme {
+    return Intl.message('Dark', name: 'darkTheme', desc: '', args: []);
+  }
+
+  /// `Choose Appearance`
+  String get chooseTheme {
+    return Intl.message(
+      'Choose Appearance',
+      name: 'chooseTheme',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Choose Language`
+  String get chooseLanguage {
+    return Intl.message(
+      'Choose Language',
+      name: 'chooseLanguage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Arabic`
+  String get arabic {
+    return Intl.message('Arabic', name: 'arabic', desc: '', args: []);
+  }
+
+  /// `English`
+  String get english {
+    return Intl.message('English', name: 'english', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

@@ -18,6 +18,8 @@ class HomeViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final transactions = getTransactions(context);
+final categories = getCategories(context);
     return Padding(
       padding: AppPadding.screen,
       child: CustomScrollView(
@@ -76,8 +78,9 @@ class HomeViewBody extends StatelessWidget {
   }
 }
 
-List<TransactionModel> transactions = [
-  TransactionModel(
+List<TransactionModel> getTransactions(BuildContext context) {
+   final l10n = context.l10n;
+  return[ TransactionModel(
     imageLight: AppAssets.foodLight,
     imageDark: AppAssets.foodDark,
     title: S.current.foodAndDrinks,
@@ -89,7 +92,7 @@ List<TransactionModel> transactions = [
   TransactionModel(
     imageLight: AppAssets.transportLight,
     imageDark: AppAssets.transportDark,
-    title: S.current.transportation,
+    title: l10n.transportation,
     subtitle: 'أوبر إلى المكتب',
     amount: '55 ج.م',
     time: '03:30 م',
@@ -98,17 +101,21 @@ List<TransactionModel> transactions = [
   TransactionModel(
     imageLight: AppAssets.transportLight,
     imageDark: AppAssets.transportDark,
-    title: S.current.transportation,
+    title: l10n.transportation,
     subtitle: 'أوبر إلى المكتب',
     amount: '55 ج.م',
     time: '03:30 م',
     type: TransactionType.income,
   ),
 ];
-List<CategoryModel> categories = [
+ }
+List<CategoryModel> getCategories(BuildContext context) {
+  final l10n = context.l10n;
+
+  return [
   CategoryModel(
     categoryId: '1',
-    title: S.current.foodAndDrinks,
+    title: l10n.foodAndDrinks,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.foodLight,
     imageDark: AppAssets.foodDark,
@@ -116,7 +123,7 @@ List<CategoryModel> categories = [
   CategoryModel(
     categoryId: '2',
 
-    title: S.current.transportation,
+    title:l10n.transportation,
     totalAmount: '450 ج.م',
     imageLight: AppAssets.transportLight,
     imageDark: AppAssets.transportDark,
@@ -124,44 +131,45 @@ List<CategoryModel> categories = [
 
   CategoryModel(
     categoryId: '3',
-    title: S.current.bills,
+    title: l10n.bills,
     totalAmount: '800 ج.م',
     imageLight: AppAssets.invoicesLight,
     imageDark: AppAssets.invoicesDark,
   ),
   CategoryModel(
     categoryId: '4',
-    title: S.current.shopping,
+    title:l10n.shopping,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.shoppingLight,
     imageDark: AppAssets.shoppingDark,
   ),
   CategoryModel(
     categoryId: '5',
-    title: S.current.health,
+    title:l10n.health,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.healthLight,
     imageDark: AppAssets.healthDark,
   ),
   CategoryModel(
     categoryId: '6',
-    title: S.current.entertainment,
+    title: l10n.entertainment,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.entertainmentLight,
     imageDark: AppAssets.entertainmentDark,
   ),
   CategoryModel(
     categoryId: '7',
-    title: S.current.education,
+    title: l10n.education,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.educationLight,
     imageDark: AppAssets.educationDark,
   ),
   CategoryModel(
     categoryId: '8',
-    title: S.current.other,
+    title: l10n.other,
     totalAmount: '1,200 ج.م',
     imageLight: AppAssets.otherLight,
     imageDark: AppAssets.otherDark,
   ),
 ];
+}

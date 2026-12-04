@@ -15,8 +15,11 @@ class SignOutNotifier extends Notifier<SignOutState> {
     if (state is SignOutLoading) return;
 
     state = SignOutLoading();
-    final result = await ref.read(authRepoProvider).signOut();
-    result.fold(
+    final repo = ref.read(authRepoProvider);
+    final result = await repo.signOut();
+    if (!ref.mounted) return;
+
+    state = result.fold<SignOutState>(
       (failure) => SignOutFailure(errMessage: failure.message),
       (_) => SignOutSuccess(),
     );

@@ -16,6 +16,7 @@ class _TransactionCategoryFilterState extends State<TransactionCategoryFilter> {
 
   @override
   Widget build(BuildContext context) {
+final categories = getCategories(context);
     return SizedBox(
       height: AppButtonSize.heightSmall,
       child: ListView.builder(

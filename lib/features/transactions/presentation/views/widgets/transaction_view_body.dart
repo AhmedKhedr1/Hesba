@@ -14,6 +14,7 @@ class TransactionViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final transactions = getTransactions(context);
     return Padding(
       padding: AppPadding.screen,
       child: CustomScrollView(

@@ -27,6 +27,7 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "Or": MessageLookupByLibrary.simpleMessage("أو"),
+    "aboutApp": MessageLookupByLibrary.simpleMessage("عن التطبيق"),
     "account": MessageLookupByLibrary.simpleMessage("حسابي"),
     "accountCreatedSuccessfully": MessageLookupByLibrary.simpleMessage(
       "تم إنشاء الحساب بنجاح",
@@ -61,8 +62,13 @@ class MessageLookup extends MessageLookupByLibrary {
       "يُتاح التطبيق للاستخدام الشخصي غير التجاري لإدارة وتتبع النفقات اليومية، ويحظر استخدامه في أي أنشطة غير مشروعة أو محاولة تعطيل خوادمه وأنظمته.",
     ),
     "appUsageTitle": MessageLookupByLibrary.simpleMessage("استخدام التطبيق"),
+    "arabic": MessageLookupByLibrary.simpleMessage("العربية"),
     "backspace": MessageLookupByLibrary.simpleMessage("مسح"),
+    "backupAndSync": MessageLookupByLibrary.simpleMessage(
+      "المزامنة والنسخ الاحتياطي",
+    ),
     "bills": MessageLookupByLibrary.simpleMessage("فواتير"),
+    "cancel": MessageLookupByLibrary.simpleMessage("إلغاء"),
     "categories": MessageLookupByLibrary.simpleMessage("الفئات"),
     "category": MessageLookupByLibrary.simpleMessage("الفئة"),
     "categoryBills": MessageLookupByLibrary.simpleMessage("فواتير"),
@@ -73,17 +79,23 @@ class MessageLookup extends MessageLookupByLibrary {
     "categoryOther": MessageLookupByLibrary.simpleMessage("أخرى"),
     "categoryShopping": MessageLookupByLibrary.simpleMessage("تسوق"),
     "categoryTransport": MessageLookupByLibrary.simpleMessage("مواصلات"),
+    "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة المرور"),
+    "chooseLanguage": MessageLookupByLibrary.simpleMessage("اختر اللغة"),
+    "chooseTheme": MessageLookupByLibrary.simpleMessage("اختر المظهر"),
+    "confirm": MessageLookupByLibrary.simpleMessage("تأكيد"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage(
       "تأكيد كلمة المرور",
     ),
     "confirmPasswordRequired": MessageLookupByLibrary.simpleMessage(
       "من فضلك أكد كلمة المرور",
     ),
+    "contactUs": MessageLookupByLibrary.simpleMessage("تواصل معنا"),
     "continueWithGoogle": MessageLookupByLibrary.simpleMessage(
       "المتابعة بحساب Google",
     ),
     "createAccount": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
     "createNewAccount": MessageLookupByLibrary.simpleMessage("إنشاء حساب جديد"),
+    "darkTheme": MessageLookupByLibrary.simpleMessage("داكن"),
     "dataAccuracyDescription": MessageLookupByLibrary.simpleMessage(
       "يقر المستخدم بأن جميع المعلومات المالية والمصروفات المدخلة تقع تحت مسؤوليته المباشرة، ويقدم التطبيق تقاريره بناءً على ما يتم تزويده به دون تقديم استشارات مالية ملزمة.",
     ),
@@ -107,6 +119,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "dataUsageTitle": MessageLookupByLibrary.simpleMessage("استخدام البيانات"),
     "date": MessageLookupByLibrary.simpleMessage("التاريخ"),
+    "deleteAccount": MessageLookupByLibrary.simpleMessage("حذف الحساب"),
     "dontHaveAccount": MessageLookupByLibrary.simpleMessage("ليس لديك حساب ؟"),
     "education": MessageLookupByLibrary.simpleMessage("تعليم"),
     "email": MessageLookupByLibrary.simpleMessage("البريد الإلكتروني"),
@@ -119,6 +132,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "emailRequired": MessageLookupByLibrary.simpleMessage(
       "من فضلك أدخل البريد الإلكتروني",
     ),
+    "english": MessageLookupByLibrary.simpleMessage("الإنجليزية"),
     "enterEmail": MessageLookupByLibrary.simpleMessage("أدخل بريدك الإلكتروني"),
     "enterFullName": MessageLookupByLibrary.simpleMessage("أدخل اسمك الكامل"),
     "entertainment": MessageLookupByLibrary.simpleMessage("ترفيه"),
@@ -138,7 +152,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "invalidEmail": MessageLookupByLibrary.simpleMessage(
       "البريد الإلكتروني غير صحيح",
     ),
+    "language": MessageLookupByLibrary.simpleMessage("اللغة"),
     "latestTransactions": MessageLookupByLibrary.simpleMessage("آخر العمليات"),
+    "lightTheme": MessageLookupByLibrary.simpleMessage("فاتح"),
     "login": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "loginSubtitle": MessageLookupByLibrary.simpleMessage(
       "سجّل دخولك لمتابعة مصاريفك",
@@ -146,6 +162,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "loginSuccessfully": MessageLookupByLibrary.simpleMessage(
       "تم تسجيل الدخول بنجاح",
     ),
+    "logout": MessageLookupByLibrary.simpleMessage("تسجيل الخروج"),
+    "logoutConfirmMessage": MessageLookupByLibrary.simpleMessage(
+      "هل أنت متأكد أنك تريد تسجيل الخروج؟",
+    ),
+    "logoutConfirmTitle": MessageLookupByLibrary.simpleMessage("تسجيل الخروج"),
+    "manageCategories": MessageLookupByLibrary.simpleMessage("إدارة الفئات"),
     "mustAcceptTerms": MessageLookupByLibrary.simpleMessage(
       "يجب الموافقة على الشروط وسياسة الخصوصية للمتابعة",
     ),
@@ -193,6 +215,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "salary": MessageLookupByLibrary.simpleMessage("مرتب"),
     "saveTransaction": MessageLookupByLibrary.simpleMessage("حفظ العملية"),
     "seeAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
+    "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
     "shopping": MessageLookupByLibrary.simpleMessage("تسوق"),
     "signupSubtitle": MessageLookupByLibrary.simpleMessage(
       "وابدأ بتسجيل مصاريفك في دقيقة",
@@ -202,6 +225,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "ابدأ بتسجيل مصاريفك في دقيقة واحدة",
     ),
     "statistics": MessageLookupByLibrary.simpleMessage("الإحصائيات"),
+    "systemTheme": MessageLookupByLibrary.simpleMessage("حسب إعدادات الجهاز"),
     "termsAcceptanceDescription": MessageLookupByLibrary.simpleMessage(
       "يشكل دخولك إلى تطبيق حسبه أو استخدامه إقرارًا صريحًا وموافقة غير مشروطة على الالتزام بجميع بنود هذه الاتفاقية وسياسة الخصوصية التابعة لها.",
     ),
@@ -209,6 +233,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "termsAndConditions": MessageLookupByLibrary.simpleMessage(
       "الشروط والأحكام",
     ),
+    "theme": MessageLookupByLibrary.simpleMessage("المظهر"),
     "today": MessageLookupByLibrary.simpleMessage("اليوم"),
     "totalExpenses": MessageLookupByLibrary.simpleMessage("المصروفات"),
     "totalIncome": MessageLookupByLibrary.simpleMessage("إجمالي الدخل"),

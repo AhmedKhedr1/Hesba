@@ -5,6 +5,7 @@ import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 import 'package:hesba/Core/routes/app_router.dart';
 import 'package:hesba/Core/themes/app_theme.dart';
 import 'package:hesba/Core/themes/theme_mode_provider.dart';
+import 'package:hesba/features/profile/presentation/providers/locale_provider.dart';
 import 'package:hesba/generated/l10n.dart';
 
 class Hesba extends ConsumerWidget {
@@ -13,6 +14,7 @@ class Hesba extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final themeMode = ref.watch(themeModeProvider);
+    final locale = ref.watch(localeProvider);
     final router = ref.watch(routerProvider);
     return ScreenUtilPlusInit(
       designSize: Size(360, 690),
@@ -28,9 +30,8 @@ class Hesba extends ConsumerWidget {
             GlobalCupertinoLocalizations.delegate,
           ],
           supportedLocales: S.delegate.supportedLocales,
-          locale: Locale('ar', 'Eg'),
+          locale: locale,
           title: 'Hesba',
-          //themeMode: ThemeMode.light,
           themeMode: themeMode,
           theme: AppTheme.light,
           darkTheme: AppTheme.dark,

@@ -25,6 +25,7 @@ class AppColors extends ThemeExtension<AppColors> {
     required this.summaryAccent,
     required this.summaryIncome,
     required this.summaryExpense,
+    required this.logout,
   });
 
   final Color background;
@@ -47,6 +48,7 @@ class AppColors extends ThemeExtension<AppColors> {
   final Color summaryExpense;
   final Color summaryStatsBackground;
   final Color onSummaryCard;
+  final Color logout;
 
   static const light = AppColors(
     background: Color(0xFFFBF9F4),
@@ -69,6 +71,7 @@ class AppColors extends ThemeExtension<AppColors> {
     summaryExpense: Color(0xFFF0826A),
     summaryStatsBackground: Color(0x14FFFFFF),
     onSummaryCard: Color(0xFFF4EFE2),
+    logout: Color(0xFFBA1A1A),
   );
 
   static const dark = AppColors(
@@ -92,6 +95,7 @@ class AppColors extends ThemeExtension<AppColors> {
     summaryExpense: Color(0xFFF0826A),
     summaryStatsBackground: Color(0x4D000000),
     onSummaryCard: Color(0xFFF4EFE2),
+    logout: Color(0xFFE06D53),
   );
 
   @override
@@ -116,6 +120,7 @@ class AppColors extends ThemeExtension<AppColors> {
     Color? summaryExpense,
     Color? summaryStatsBackground,
     Color? onSummaryCard,
+    Color? logout,
   }) {
     return AppColors(
       background: background ?? this.background,
@@ -140,6 +145,7 @@ class AppColors extends ThemeExtension<AppColors> {
       summaryStatsBackground:
           summaryStatsBackground ?? this.summaryStatsBackground,
       onSummaryCard: onSummaryCard ?? this.onSummaryCard,
+      logout: logout ?? this.logout,
     );
   }
 
@@ -183,6 +189,7 @@ class AppColors extends ThemeExtension<AppColors> {
       summaryAccent: Color.lerp(summaryAccent, other.summaryAccent, t)!,
       summaryIncome: Color.lerp(summaryIncome, other.summaryIncome, t)!,
       summaryExpense: Color.lerp(summaryExpense, other.summaryExpense, t)!,
+      logout: Color.lerp(logout, other.logout, t)!,
     );
   }
 }

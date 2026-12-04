@@ -115,6 +115,26 @@
 "categoryOther": "أخرى",
  "noNewNotifications": "لا توجد إشعارات جديدة",
   "noNewNotificationsHint": "سنخبرك فور وصول أي تنبيهات أو ملخصات مالية جديدة",
-  "notifications": "الإشعارات"
-
+  "notifications": "الإشعارات",
+  "logout": "تسجيل الخروج",
+  "deleteAccount": "حذف الحساب",
+  "contactUs": "تواصل معنا",
+  "changePassword": "تغيير كلمة المرور",
+  "backupAndSync": "المزامنة والنسخ الاحتياطي",
+  "manageCategories": "إدارة الفئات",
+  "theme": "المظهر",
+  "language": "اللغة",
+  "aboutApp": "عن التطبيق",
+  "settings": "الإعدادات",
+  "logoutConfirmTitle": "تسجيل الخروج",
+  "logoutConfirmMessage": "هل أنت متأكد أنك تريد تسجيل الخروج؟",
+  "cancel": "إلغاء",
+"confirm": "تأكيد",
+"systemTheme": "حسب إعدادات الجهاز",
+"lightTheme": "فاتح",
+"darkTheme": "داكن",
+"chooseTheme": "اختر المظهر",
+"chooseLanguage": "اختر اللغة",
+  "arabic": "العربية",
+  "english": "الإنجليزية"
 }

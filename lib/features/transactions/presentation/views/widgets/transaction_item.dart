@@ -51,18 +51,27 @@ class TransactionItem extends StatelessWidget {
             ),
           ),
           AppGap.hSm,
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Text(_transactionModel.title, style: AppTextStyles.titleSmall),
-              Text(
-                _transactionModel.subtitle,
-                style: AppTextStyles.body.copyWith(
-                  color: context.colors.textSecondary,
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  _transactionModel.title,
+                  style: AppTextStyles.titleSmall,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                 ),
-              ),
-            ],
+                Text(
+                  _transactionModel.subtitle,
+                  style: AppTextStyles.body.copyWith(
+                    color: context.colors.textSecondary,
+                  ),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                ),
+              ],
+            ),
           ),
           Spacer(),
           Column(

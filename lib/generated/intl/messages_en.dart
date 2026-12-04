@@ -27,6 +27,7 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "Or": MessageLookupByLibrary.simpleMessage("OR"),
+    "aboutApp": MessageLookupByLibrary.simpleMessage("About App"),
     "account": MessageLookupByLibrary.simpleMessage("My Account"),
     "accountCreatedSuccessfully": MessageLookupByLibrary.simpleMessage(
       "Account created successfully",
@@ -61,8 +62,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "The application is available for personal, non-commercial use to manage and track daily expenses. It is prohibited to use it for any unlawful activities or attempt to disrupt its servers or systems.",
     ),
     "appUsageTitle": MessageLookupByLibrary.simpleMessage("Application Usage"),
+    "arabic": MessageLookupByLibrary.simpleMessage("Arabic"),
     "backspace": MessageLookupByLibrary.simpleMessage("Delete"),
+    "backupAndSync": MessageLookupByLibrary.simpleMessage("Backup & Sync"),
     "bills": MessageLookupByLibrary.simpleMessage("Bills"),
+    "cancel": MessageLookupByLibrary.simpleMessage("Cancel"),
     "categories": MessageLookupByLibrary.simpleMessage("Categories"),
     "category": MessageLookupByLibrary.simpleMessage("Category"),
     "categoryBills": MessageLookupByLibrary.simpleMessage("Bills"),
@@ -75,10 +79,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "categoryOther": MessageLookupByLibrary.simpleMessage("Other"),
     "categoryShopping": MessageLookupByLibrary.simpleMessage("Shopping"),
     "categoryTransport": MessageLookupByLibrary.simpleMessage("Transport"),
+    "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
+    "chooseLanguage": MessageLookupByLibrary.simpleMessage("Choose Language"),
+    "chooseTheme": MessageLookupByLibrary.simpleMessage("Choose Appearance"),
+    "confirm": MessageLookupByLibrary.simpleMessage("Confirm"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
     "confirmPasswordRequired": MessageLookupByLibrary.simpleMessage(
       "Please confirm your password",
     ),
+    "contactUs": MessageLookupByLibrary.simpleMessage("Contact Us"),
     "continueWithGoogle": MessageLookupByLibrary.simpleMessage(
       "Continue with Google",
     ),
@@ -86,6 +95,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "createNewAccount": MessageLookupByLibrary.simpleMessage(
       "Create New Account",
     ),
+    "darkTheme": MessageLookupByLibrary.simpleMessage("Dark"),
     "dataAccuracyDescription": MessageLookupByLibrary.simpleMessage(
       "The user acknowledges that all financial information and expenses entered are their direct responsibility. The application provides reports based on the information supplied without providing binding financial advice.",
     ),
@@ -111,6 +121,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "dataUsageTitle": MessageLookupByLibrary.simpleMessage("Data Usage"),
     "date": MessageLookupByLibrary.simpleMessage("Date"),
+    "deleteAccount": MessageLookupByLibrary.simpleMessage("Delete Account"),
     "dontHaveAccount": MessageLookupByLibrary.simpleMessage(
       "Don\'t have an account ?",
     ),
@@ -125,6 +136,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "emailRequired": MessageLookupByLibrary.simpleMessage(
       "Please enter your email",
     ),
+    "english": MessageLookupByLibrary.simpleMessage("English"),
     "enterEmail": MessageLookupByLibrary.simpleMessage("Enter your email"),
     "enterFullName": MessageLookupByLibrary.simpleMessage(
       "Enter your full name",
@@ -144,15 +156,25 @@ class MessageLookup extends MessageLookupByLibrary {
     "invalidEmail": MessageLookupByLibrary.simpleMessage(
       "The email address is invalid",
     ),
+    "language": MessageLookupByLibrary.simpleMessage("Language"),
     "latestTransactions": MessageLookupByLibrary.simpleMessage(
       "Latest Transactions",
     ),
+    "lightTheme": MessageLookupByLibrary.simpleMessage("Light"),
     "login": MessageLookupByLibrary.simpleMessage("Log In"),
     "loginSubtitle": MessageLookupByLibrary.simpleMessage(
       "Sign in to keep track of your expenses",
     ),
     "loginSuccessfully": MessageLookupByLibrary.simpleMessage(
       "Logged in successfully",
+    ),
+    "logout": MessageLookupByLibrary.simpleMessage("Log Out"),
+    "logoutConfirmMessage": MessageLookupByLibrary.simpleMessage(
+      "Are you sure you want to log out?",
+    ),
+    "logoutConfirmTitle": MessageLookupByLibrary.simpleMessage("Log Out"),
+    "manageCategories": MessageLookupByLibrary.simpleMessage(
+      "Manage Categories",
     ),
     "mustAcceptTerms": MessageLookupByLibrary.simpleMessage(
       "You must accept the terms and privacy policy to continue",
@@ -205,6 +227,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "salary": MessageLookupByLibrary.simpleMessage("Salary"),
     "saveTransaction": MessageLookupByLibrary.simpleMessage("Save Transaction"),
     "seeAll": MessageLookupByLibrary.simpleMessage("See All"),
+    "settings": MessageLookupByLibrary.simpleMessage("Settings"),
     "shopping": MessageLookupByLibrary.simpleMessage("Shopping"),
     "signupSubtitle": MessageLookupByLibrary.simpleMessage(
       "Start tracking your expenses in just one minute",
@@ -214,6 +237,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Start tracking your expenses in just one minute",
     ),
     "statistics": MessageLookupByLibrary.simpleMessage("Statistics"),
+    "systemTheme": MessageLookupByLibrary.simpleMessage("System"),
     "termsAcceptanceDescription": MessageLookupByLibrary.simpleMessage(
       "By accessing or using the Hesba application, you expressly acknowledge and agree unconditionally to comply with all the terms of this agreement and its associated Privacy Policy.",
     ),
@@ -221,6 +245,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Acceptance of Terms",
     ),
     "termsAndConditions": MessageLookupByLibrary.simpleMessage("Terms"),
+    "theme": MessageLookupByLibrary.simpleMessage("Appearance"),
     "today": MessageLookupByLibrary.simpleMessage("Today"),
     "totalExpenses": MessageLookupByLibrary.simpleMessage("Expenses"),
     "totalIncome": MessageLookupByLibrary.simpleMessage("Total income"),

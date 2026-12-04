@@ -9,7 +9,7 @@ import 'package:hesba/features/Auth/presentation/views/privacy_policy_view.dart'
 import 'package:hesba/features/Auth/presentation/views/sign_up_view.dart';
 import 'package:hesba/features/Auth/presentation/views/terms_and_conditions_view.dart';
 import 'package:hesba/features/home/presentation/views/notification_view.dart';
-import 'package:hesba/features/profile/profile_view.dart';
+import 'package:hesba/features/profile/presentation/views/profile_view.dart';
 import 'package:hesba/features/transactions/presentation/views/add_transaction_view.dart';
 import 'package:hesba/features/home/presentation/views/home_view.dart';
 import 'package:hesba/features/transactions/presentation/views/transaction_view.dart';

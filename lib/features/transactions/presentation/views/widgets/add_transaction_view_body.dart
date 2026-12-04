@@ -65,6 +65,7 @@ class _AddTransactionViewBodyState extends State<AddTransactionViewBody> {
 
   @override
   Widget build(BuildContext context) {
+    final categories = getCategories(context);
     return Padding(
       padding: AppPadding.screen,
       child: CustomScrollView(

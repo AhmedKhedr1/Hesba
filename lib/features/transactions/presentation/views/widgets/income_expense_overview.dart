@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
+import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
 import 'package:hesba/features/home/presentation/views/widgets/money_formatter.dart';
 
@@ -28,9 +30,7 @@ class IncomeExpenseSummary extends StatelessWidget {
             color: context.colors.income,
           ),
         ),
-
-        Container(width: 1, height: 18, color: context.colors.border),
-
+        Container(width: 1.w, height: 18.h, color: context.colors.border),
         Expanded(
           child: _SummaryItem(
             title: context.l10n.totalExpenses,
@@ -64,23 +64,33 @@ class _SummaryItem extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         Container(
-          width: 8,
-          height: 8,
+          width: 8.w,
+          height: 8.h,
           decoration: BoxDecoration(color: color, shape: BoxShape.circle),
         ),
-        const SizedBox(width: 6),
-        Text(
-          title,
-          style: AppTextStyles.caption.copyWith(
-            color: context.colors.textSecondary,
+        AppGap.hXs,
+        Flexible(
+          child: Text(
+            title,
+            style: AppTextStyles.caption.copyWith(
+              color: context.colors.textSecondary,
+            ),
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
           ),
         ),
-        const SizedBox(width: 6),
-        Text(
-          amount,
-          style: AppTextStyles.body.copyWith(color: context.colors.textPrimary),
+        AppGap.hXs,
+        Flexible(
+          child: Text(
+            amount,
+            style: AppTextStyles.body.copyWith(
+              color: context.colors.textPrimary,
+            ),
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+          ),
         ),
-        const SizedBox(width: 4),
+        AppGap.hXs,
         Text(
           currency,
           style: AppTextStyles.caption.copyWith(

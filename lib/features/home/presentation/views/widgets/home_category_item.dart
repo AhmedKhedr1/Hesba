@@ -45,7 +45,14 @@ class HomeCategoryItem extends StatelessWidget {
             ),
           ),
           AppGap.vSm,
-          Text(_categoryModel.title, style: AppTextStyles.amountSmall),
+          Flexible(
+            child: Text(
+              _categoryModel.title,
+              style: AppTextStyles.amountSmall,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+            ),
+          ),
           AppGap.vXs,
           Text(
             _categoryModel.totalAmount,
