@@ -136,5 +136,17 @@
 "chooseTheme": "اختر المظهر",
 "chooseLanguage": "اختر اللغة",
   "arabic": "العربية",
-  "english": "الإنجليزية"
+  "english": "الإنجليزية",
+  "recentLoginRequired":"يرجى تسجيل الدخول مرة أخرى لتأكيد هويتك قبل حذف الحساب.",
+  "deleteAccountConfirmation": "هل أنت متأكد أنك تريد حذف حسابك؟ لا يمكن التراجع عن هذا الإجراء.",
+"verifyYourIdentity": "تأكيد هويتك",
+"reauthenticationMessage": "يرجى تسجيل الدخول مرة أخرى قبل حذف حسابك.",
+"continueWithPassword": "المتابعة باستخدام كلمة المرور",
+"noSupportedSignInMethod": "لا توجد طريقة تسجيل دخول مدعومة لهذا الحساب.",
+"accountDeletedSuccessfully": "تم حذف الحساب بنجاح",
+"transactionDetails": "تفاصيل العملية",
+"time": "الوقت",
+"note": "الملاحظة",
+"edit": "تعديل",
+"delete": "حذف"
 }

@@ -1169,6 +1169,106 @@ class S {
   String get english {
     return Intl.message('English', name: 'english', desc: '', args: []);
   }
+
+  /// `Please sign in again to verify your identity before deleting your account.`
+  String get recentLoginRequired {
+    return Intl.message(
+      'Please sign in again to verify your identity before deleting your account.',
+      name: 'recentLoginRequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Are you sure you want to delete your account? This action cannot be undone.`
+  String get deleteAccountConfirmation {
+    return Intl.message(
+      'Are you sure you want to delete your account? This action cannot be undone.',
+      name: 'deleteAccountConfirmation',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Verify your identity`
+  String get verifyYourIdentity {
+    return Intl.message(
+      'Verify your identity',
+      name: 'verifyYourIdentity',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please sign in again before deleting your account.`
+  String get reauthenticationMessage {
+    return Intl.message(
+      'Please sign in again before deleting your account.',
+      name: 'reauthenticationMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Continue with password`
+  String get continueWithPassword {
+    return Intl.message(
+      'Continue with password',
+      name: 'continueWithPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `No supported sign-in method was found.`
+  String get noSupportedSignInMethod {
+    return Intl.message(
+      'No supported sign-in method was found.',
+      name: 'noSupportedSignInMethod',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Account deleted successfully`
+  String get accountDeletedSuccessfully {
+    return Intl.message(
+      'Account deleted successfully',
+      name: 'accountDeletedSuccessfully',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Transaction Details`
+  String get transactionDetails {
+    return Intl.message(
+      'Transaction Details',
+      name: 'transactionDetails',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Time`
+  String get time {
+    return Intl.message('Time', name: 'time', desc: '', args: []);
+  }
+
+  /// `Note`
+  String get note {
+    return Intl.message('Note', name: 'note', desc: '', args: []);
+  }
+
+  /// `Edit`
+  String get edit {
+    return Intl.message('Edit', name: 'edit', desc: '', args: []);
+  }
+
+  /// `Delete`
+  String get delete {
+    return Intl.message('Delete', name: 'delete', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

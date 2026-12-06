@@ -1,19 +1,20 @@
+import 'package:hesba/features/transactions/data/models/category_model.dart';
+
 class TransactionModel {
-  final String imageLight, imageDark;
-  final String title;
-  final String subtitle;
+  final String transactionId;
+  final CategoryModel category;
   final String amount;
-  final String time;
+  final DateTime dateTime;
   final TransactionType type;
+  final String? note;
 
   const TransactionModel({
-    required this.imageLight,
-    required this.imageDark,
-    required this.title,
-    required this.subtitle,
+    required this.transactionId,
+    required this.category,
     required this.amount,
-    required this.time,
+    required this.dateTime,
     required this.type,
+    this.note,
   });
 }
 

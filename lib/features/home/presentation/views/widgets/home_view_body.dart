@@ -11,7 +11,6 @@ import 'package:hesba/features/home/presentation/views/widgets/home_category_lis
 import 'package:hesba/features/home/presentation/views/widgets/month_selector.dart';
 import 'package:hesba/features/home/presentation/views/widgets/summary_card.dart';
 import 'package:hesba/features/transactions/presentation/views/widgets/transaction_item.dart';
-import 'package:hesba/generated/l10n.dart';
 
 class HomeViewBody extends StatelessWidget {
   const new({super.key});
@@ -19,7 +18,7 @@ class HomeViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final transactions = getTransactions(context);
-final categories = getCategories(context);
+    final categories = getCategories(context);
     return Padding(
       padding: AppPadding.screen,
       child: CustomScrollView(
@@ -79,97 +78,102 @@ final categories = getCategories(context);
 }
 
 List<TransactionModel> getTransactions(BuildContext context) {
-   final l10n = context.l10n;
-  return[ TransactionModel(
-    imageLight: AppAssets.foodLight,
-    imageDark: AppAssets.foodDark,
-    title: S.current.foodAndDrinks,
-    subtitle: 'غداء عمل مطعم الفيروز',
-    amount: '85 ج.م',
-    time: '02:30 م',
-    type: TransactionType.expense,
-  ),
-  TransactionModel(
-    imageLight: AppAssets.transportLight,
-    imageDark: AppAssets.transportDark,
-    title: l10n.transportation,
-    subtitle: 'أوبر إلى المكتب',
-    amount: '55 ج.م',
-    time: '03:30 م',
-    type: TransactionType.expense,
-  ),
-  TransactionModel(
-    imageLight: AppAssets.transportLight,
-    imageDark: AppAssets.transportDark,
-    title: l10n.transportation,
-    subtitle: 'أوبر إلى المكتب',
-    amount: '55 ج.م',
-    time: '03:30 م',
-    type: TransactionType.income,
-  ),
-];
- }
+  final categories = getCategories(context);
+
+  return [
+    TransactionModel(
+      transactionId: '1',
+      category: categories[0],
+      note: 'غداء عمل مطعم الفيروز',
+      amount: '85 ج.م',
+      dateTime: DateTime(2026, 12, 6, 14, 30),
+      type: TransactionType.expense,
+    ),
+    TransactionModel(
+      transactionId: '2',
+      category: categories[1],
+      note: 'أوبر إلى المكتب',
+      amount: '55 ج.م',
+      dateTime: DateTime(2026, 12, 6, 15, 30),
+      type: TransactionType.expense,
+    ),
+    TransactionModel(
+      transactionId: '3',
+      category: categories[8],
+      note: 'راتب شهري',
+      amount: '5000 ج.م',
+      dateTime: DateTime(2026, 12, 6, 16, 30),
+      type: TransactionType.income,
+    ),
+  ];
+}
+
 List<CategoryModel> getCategories(BuildContext context) {
   final l10n = context.l10n;
 
   return [
-  CategoryModel(
-    categoryId: '1',
-    title: l10n.foodAndDrinks,
-    totalAmount: '1,200 ج.م',
-    imageLight: AppAssets.foodLight,
-    imageDark: AppAssets.foodDark,
-  ),
-  CategoryModel(
-    categoryId: '2',
-
-    title:l10n.transportation,
-    totalAmount: '450 ج.م',
-    imageLight: AppAssets.transportLight,
-    imageDark: AppAssets.transportDark,
-  ),
-
-  CategoryModel(
-    categoryId: '3',
-    title: l10n.bills,
-    totalAmount: '800 ج.م',
-    imageLight: AppAssets.invoicesLight,
-    imageDark: AppAssets.invoicesDark,
-  ),
-  CategoryModel(
-    categoryId: '4',
-    title:l10n.shopping,
-    totalAmount: '1,200 ج.م',
-    imageLight: AppAssets.shoppingLight,
-    imageDark: AppAssets.shoppingDark,
-  ),
-  CategoryModel(
-    categoryId: '5',
-    title:l10n.health,
-    totalAmount: '1,200 ج.م',
-    imageLight: AppAssets.healthLight,
-    imageDark: AppAssets.healthDark,
-  ),
-  CategoryModel(
-    categoryId: '6',
-    title: l10n.entertainment,
-    totalAmount: '1,200 ج.م',
-    imageLight: AppAssets.entertainmentLight,
-    imageDark: AppAssets.entertainmentDark,
-  ),
-  CategoryModel(
-    categoryId: '7',
-    title: l10n.education,
-    totalAmount: '1,200 ج.م',
-    imageLight: AppAssets.educationLight,
-    imageDark: AppAssets.educationDark,
-  ),
-  CategoryModel(
-    categoryId: '8',
-    title: l10n.other,
-    totalAmount: '1,200 ج.م',
-    imageLight: AppAssets.otherLight,
-    imageDark: AppAssets.otherDark,
-  ),
-];
+    CategoryModel(
+      categoryId: '1',
+      title: l10n.foodAndDrinks,
+      imageLight: AppAssets.foodLight,
+      imageDark: AppAssets.foodDark,
+      totalAmount: '1,200 ج.م',
+    ),
+    CategoryModel(
+      categoryId: '2',
+      title: l10n.transportation,
+      imageLight: AppAssets.transportLight,
+      imageDark: AppAssets.transportDark,
+      totalAmount: '450 ج.م',
+    ),
+    CategoryModel(
+      categoryId: '3',
+      title: l10n.bills,
+      imageLight: AppAssets.invoicesLight,
+      imageDark: AppAssets.invoicesDark,
+      totalAmount: '800 ج.م',
+    ),
+    CategoryModel(
+      categoryId: '4',
+      title: l10n.shopping,
+      imageLight: AppAssets.shoppingLight,
+      imageDark: AppAssets.shoppingDark,
+      totalAmount: '1,200 ج.م',
+    ),
+    CategoryModel(
+      categoryId: '5',
+      title: l10n.health,
+      imageLight: AppAssets.healthLight,
+      imageDark: AppAssets.healthDark,
+      totalAmount: '1,200 ج.م',
+    ),
+    CategoryModel(
+      categoryId: '6',
+      title: l10n.entertainment,
+      imageLight: AppAssets.entertainmentLight,
+      imageDark: AppAssets.entertainmentDark,
+      totalAmount: '1,200 ج.م',
+    ),
+    CategoryModel(
+      categoryId: '7',
+      title: l10n.education,
+      imageLight: AppAssets.educationLight,
+      imageDark: AppAssets.educationDark,
+      totalAmount: '1,200 ج.م',
+    ),
+    CategoryModel(
+      categoryId: '8',
+      title: l10n.other,
+      imageLight: AppAssets.otherLight,
+      imageDark: AppAssets.otherDark,
+      totalAmount: '1,200 ج.م',
+    ),
+    CategoryModel(
+      categoryId: '9',
+      title: l10n.income,
+      imageLight: AppAssets.incomeLight,
+      imageDark: AppAssets.incomeDark,
+      totalAmount: '9000 ج.م',
+    ),
+  ];
 }

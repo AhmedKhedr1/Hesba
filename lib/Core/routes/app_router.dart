@@ -10,8 +10,10 @@ import 'package:hesba/features/Auth/presentation/views/sign_up_view.dart';
 import 'package:hesba/features/Auth/presentation/views/terms_and_conditions_view.dart';
 import 'package:hesba/features/home/presentation/views/notification_view.dart';
 import 'package:hesba/features/profile/presentation/views/profile_view.dart';
+import 'package:hesba/features/transactions/data/models/transaction_model.dart';
 import 'package:hesba/features/transactions/presentation/views/add_transaction_view.dart';
 import 'package:hesba/features/home/presentation/views/home_view.dart';
+import 'package:hesba/features/transactions/presentation/views/transaction_details_view.dart';
 import 'package:hesba/features/transactions/presentation/views/transaction_view.dart';
 import 'package:hesba/features/main/presentation/views/main_shell_view.dart';
 import 'package:hesba/stats_view.dart';
@@ -74,6 +76,17 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: AppRoutes.notificationView,
         builder: (context, state) => const NotificationView(),
       ),
+GoRoute(
+  path: AppRoutes.transactionDetailsView,
+  builder: (context, state) {
+    final transactionModel =
+        state.extra as TransactionModel;
+
+    return TransactionDetailsView(
+      transactionModel: transactionModel,
+    );
+  },
+),
 
       GoRoute(
         path: AppRoutes.addTransactionView,

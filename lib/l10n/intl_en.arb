@@ -136,5 +136,17 @@
 "chooseTheme": "Choose Appearance",
  "chooseLanguage": "Choose Language",
   "arabic": "Arabic",
-  "english": "English"
+  "english": "English",
+    "recentLoginRequired":"Please sign in again to verify your identity before deleting your account.",
+    "deleteAccountConfirmation": "Are you sure you want to delete your account? This action cannot be undone.",
+    "verifyYourIdentity": "Verify your identity",
+"reauthenticationMessage": "Please sign in again before deleting your account.",
+"continueWithPassword": "Continue with password",
+"noSupportedSignInMethod": "No supported sign-in method was found.",
+"accountDeletedSuccessfully": "Account deleted successfully",
+"transactionDetails": "Transaction Details",
+"time": "Time",
+"note": "Note",
+"edit": "Edit",
+"delete": "Delete"
 }

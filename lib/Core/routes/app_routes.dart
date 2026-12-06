@@ -9,6 +9,6 @@ class AppRoutes {
   static const String profileView = '/profileView';
   static const String statsView = '/statsView';
   static const String addTransactionView = '/addTransactionView';
-    static const String notificationView = '/notificationView';
-
+  static const String notificationView = '/notificationView';
+  static const String transactionDetailsView = '/transactionDetailsView';
 }

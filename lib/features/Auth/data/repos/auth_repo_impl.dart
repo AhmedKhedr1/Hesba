@@ -1,4 +1,5 @@
 import 'package:dartz/dartz.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 
 import 'package:hesba/Core/errors/exceptions.dart';
 import 'package:hesba/Core/errors/failures.dart';
@@ -63,6 +64,7 @@ class AuthRepoImpl implements AuthRepo {
       return left(ServerFailure(S.current.unknownError));
     }
   }
+
   @override
   Stream<UserEntity?> authStateChanges() => _service.authStateChanges().map(
     (user) => user == null ? null : UserModel.fromFirebaseUser(user),
@@ -77,4 +79,50 @@ class AuthRepoImpl implements AuthRepo {
       return left(ServerFailure(S.current.unknownError));
     }
   }
+
+  @override
+  Future<Either<Failure, Unit>> deleteUser() async {
+    try {
+      await _service.deleteUser();
+
+      return right(unit);
+    } on FirebaseAuthException catch (e) {
+      if (e.code == 'requires-recent-login') {
+        return left(RecentLoginRequiredFailure(S.current.recentLoginRequired));
+      }
+      return left(ServerFailure(S.current.unknownError));
+    } catch (_) {
+      return left(ServerFailure(S.current.unknownError));
+    }
+  }
+
+  @override
+  Future<Either<Failure, Unit>> reauthenticateWithPassword({
+    required String password,
+  }) async {
+    try {
+      await _service.reauthenticateWithPassword(password);
+      return right(unit);
+    } on FirebaseAuthException {
+      return left(ServerFailure(S.current.unknownError));
+    } catch (_) {
+      return left(ServerFailure(S.current.unknownError));
+    }
+  }
+
+  @override
+  Future<Either<Failure, Unit>> reauthenticateWithGoogle() async {
+    try {
+      await _service.reauthenticateWithGoogle();
+      return right(unit);
+    } on FirebaseAuthException {
+      return left(ServerFailure(S.current.unknownError));
+    } catch (_) {
+      return left(ServerFailure(S.current.unknownError));
+    }
+  }
+  @override
+List<String> getUserProviders() {
+  return _service.getUserProviders();
+}
 }

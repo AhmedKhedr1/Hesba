@@ -32,6 +32,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "accountCreatedSuccessfully": MessageLookupByLibrary.simpleMessage(
       "تم إنشاء الحساب بنجاح",
     ),
+    "accountDeletedSuccessfully": MessageLookupByLibrary.simpleMessage(
+      "تم حذف الحساب بنجاح",
+    ),
     "accountDeletionDescription": MessageLookupByLibrary.simpleMessage(
       "يحق للمستخدم طلب إغلاق حسابه وحذف كافة بياناته المالية المحفوظة في أي وقت عبر إعدادات التطبيق، كما يحق لإدارة التطبيق تعليق أي حساب يخالف الشروط.",
     ),
@@ -93,6 +96,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "continueWithGoogle": MessageLookupByLibrary.simpleMessage(
       "المتابعة بحساب Google",
     ),
+    "continueWithPassword": MessageLookupByLibrary.simpleMessage(
+      "المتابعة باستخدام كلمة المرور",
+    ),
     "createAccount": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
     "createNewAccount": MessageLookupByLibrary.simpleMessage("إنشاء حساب جديد"),
     "darkTheme": MessageLookupByLibrary.simpleMessage("داكن"),
@@ -119,8 +125,13 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "dataUsageTitle": MessageLookupByLibrary.simpleMessage("استخدام البيانات"),
     "date": MessageLookupByLibrary.simpleMessage("التاريخ"),
+    "delete": MessageLookupByLibrary.simpleMessage("حذف"),
     "deleteAccount": MessageLookupByLibrary.simpleMessage("حذف الحساب"),
+    "deleteAccountConfirmation": MessageLookupByLibrary.simpleMessage(
+      "هل أنت متأكد أنك تريد حذف حسابك؟ لا يمكن التراجع عن هذا الإجراء.",
+    ),
     "dontHaveAccount": MessageLookupByLibrary.simpleMessage("ليس لديك حساب ؟"),
+    "edit": MessageLookupByLibrary.simpleMessage("تعديل"),
     "education": MessageLookupByLibrary.simpleMessage("تعليم"),
     "email": MessageLookupByLibrary.simpleMessage("البريد الإلكتروني"),
     "emailAlreadyInUse": MessageLookupByLibrary.simpleMessage(
@@ -185,9 +196,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "noNewNotificationsHint": MessageLookupByLibrary.simpleMessage(
       "سنخبرك فور وصول أي تنبيهات أو ملخصات مالية جديدة",
     ),
+    "noSupportedSignInMethod": MessageLookupByLibrary.simpleMessage(
+      "لا توجد طريقة تسجيل دخول مدعومة لهذا الحساب.",
+    ),
     "noTransactionsThisMonth": MessageLookupByLibrary.simpleMessage(
       "مفيش عمليات في الشهر ده",
     ),
+    "note": MessageLookupByLibrary.simpleMessage("الملاحظة"),
     "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
     "other": MessageLookupByLibrary.simpleMessage("أخرى"),
     "password": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
@@ -210,6 +225,12 @@ class MessageLookup extends MessageLookupByLibrary {
       "تحديثات سياسة الخصوصية",
     ),
     "privacyPolicy": MessageLookupByLibrary.simpleMessage("سياسة الخصوصية"),
+    "reauthenticationMessage": MessageLookupByLibrary.simpleMessage(
+      "يرجى تسجيل الدخول مرة أخرى قبل حذف حسابك.",
+    ),
+    "recentLoginRequired": MessageLookupByLibrary.simpleMessage(
+      "يرجى تسجيل الدخول مرة أخرى لتأكيد هويتك قبل حذف الحساب.",
+    ),
     "remainingBalance": MessageLookupByLibrary.simpleMessage("الرصيد المتبقي"),
     "remainingPercent": m0,
     "salary": MessageLookupByLibrary.simpleMessage("مرتب"),
@@ -234,9 +255,13 @@ class MessageLookup extends MessageLookupByLibrary {
       "الشروط والأحكام",
     ),
     "theme": MessageLookupByLibrary.simpleMessage("المظهر"),
+    "time": MessageLookupByLibrary.simpleMessage("الوقت"),
     "today": MessageLookupByLibrary.simpleMessage("اليوم"),
     "totalExpenses": MessageLookupByLibrary.simpleMessage("المصروفات"),
     "totalIncome": MessageLookupByLibrary.simpleMessage("إجمالي الدخل"),
+    "transactionDetails": MessageLookupByLibrary.simpleMessage(
+      "تفاصيل العملية",
+    ),
     "transactions": MessageLookupByLibrary.simpleMessage("العمليات"),
     "transportation": MessageLookupByLibrary.simpleMessage("مواصلات"),
     "unknownError": MessageLookupByLibrary.simpleMessage(
@@ -250,6 +275,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "يحق للمستخدم الوصول إلى بياناته وطلب تعديلها أو حذفها وفقًا للخيارات المتاحة داخل التطبيق.",
     ),
     "userRightsTitle": MessageLookupByLibrary.simpleMessage("حقوق المستخدم"),
+    "verifyYourIdentity": MessageLookupByLibrary.simpleMessage("تأكيد هويتك"),
     "weakPassword": MessageLookupByLibrary.simpleMessage(
       "كلمة المرور ضعيفة جدًا",
     ),

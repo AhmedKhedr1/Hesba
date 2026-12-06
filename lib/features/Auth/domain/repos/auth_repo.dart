@@ -17,4 +17,11 @@ abstract class AuthRepo {
 
   Stream<UserEntity?> authStateChanges();
   Future<Either<Failure, Unit>> signOut();
+  Future<Either<Failure, Unit>> deleteUser();
+  Future<Either<Failure, Unit>> reauthenticateWithPassword({
+    required String password,
+  });
+
+  Future<Either<Failure, Unit>> reauthenticateWithGoogle();
+  List<String> getUserProviders();
 }

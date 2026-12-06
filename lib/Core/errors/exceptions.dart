@@ -10,3 +10,4 @@ class CustomException implements Exception {
 class CancelledException implements Exception {
   const CancelledException();
 }
+class RecentLoginRequiredException implements Exception {}

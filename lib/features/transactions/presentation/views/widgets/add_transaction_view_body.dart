@@ -40,7 +40,6 @@ class _AddTransactionViewBodyState extends State<AddTransactionViewBody> {
     if (picked != null && mounted) setState(() => _date = picked);
   }
 
-  /// "اليوم، 25 نوفمبر" / "أمس، 24 نوفمبر" / "23 نوفمبر"
   String _dateLabel(BuildContext context) {
     final l10n = context.l10n;
     final locale = Localizations.localeOf(context);

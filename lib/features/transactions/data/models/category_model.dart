@@ -7,6 +7,5 @@ class CategoryModel {
     required this.imageLight,
     required this.imageDark,
     required this.totalAmount,
-    image,
   });
 }

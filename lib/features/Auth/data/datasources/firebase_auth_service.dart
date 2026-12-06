@@ -86,4 +86,54 @@ class FirebaseAuthService {
     await _auth.signOut();
     await GoogleSignIn.instance.signOut();
   }
+
+  Future<void> deleteUser() async {
+    final user = _auth.currentUser;
+
+    if (user == null) {
+      throw Exception('User is not authenticated');
+    }
+    await user.delete();
+  }
+
+  Future<void> reauthenticateWithPassword(String password) async {
+    final user = _auth.currentUser;
+
+    if (user == null || user.email == null) {
+      throw Exception('User is not authenticated');
+    }
+
+    final credential = EmailAuthProvider.credential(
+      email: user.email!,
+      password: password,
+    );
+
+    await user.reauthenticateWithCredential(credential);
+  }
+
+  Future<void> reauthenticateWithGoogle() async {
+    final googleUser = await GoogleSignIn.instance.authenticate();
+
+    final googleAuth = googleUser.authentication;
+
+    final credential = GoogleAuthProvider.credential(
+      idToken: googleAuth.idToken,
+    );
+
+    final user = _auth.currentUser;
+
+    if (user == null) {
+      throw Exception('User is not authenticated');
+    }
+    await user.reauthenticateWithCredential(credential);
+  }
+List<String> getUserProviders() {
+  final user = _auth.currentUser;
+
+  if (user == null) return [];
+
+  return user.providerData
+      .map((info) => info.providerId)
+      .toList();
+}
 }

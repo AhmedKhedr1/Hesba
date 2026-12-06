@@ -11,6 +11,6 @@ class SettingsItemModel {
 
   final String imageLight, imageDark;
   final String title;
-  Function()? onTap;
+  final VoidCallback onTap;
   Color? color;
 }

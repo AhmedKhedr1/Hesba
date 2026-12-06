@@ -34,6 +34,7 @@ class EmptyNotificationsView extends StatelessWidget {
           style: AppTextStyles.body.copyWith(
             color: context.colors.textSecondary,
           ),
+          textAlign: TextAlign.center,
         ),
       ],
     );

@@ -11,3 +11,6 @@ class ServerFailure extends Failure {
 class CancelledFailure extends Failure {
   const CancelledFailure(super.message);
 }
+class RecentLoginRequiredFailure extends Failure {
+  RecentLoginRequiredFailure(super.message);
+}

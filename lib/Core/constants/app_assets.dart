@@ -61,4 +61,9 @@ class AppAssets {
   static final String deleteDark = '$_iconpath/delete_dark.svg';
   static final String contactusLight = '$_iconpath/contactus_light.svg';
   static final String contactusDark = '$_iconpath/contactus_dark.svg';
+  static final String editLight = '$_iconpath/edit_light.svg';
+  static final String editDark = '$_iconpath/edit_dark.svg';
+  static final String incomeLight = '$_iconpath/income_light.svg';
+
+  static final String incomeDark = '$_iconpath/income_dark.svg';
 }

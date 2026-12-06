@@ -32,6 +32,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "accountCreatedSuccessfully": MessageLookupByLibrary.simpleMessage(
       "Account created successfully",
     ),
+    "accountDeletedSuccessfully": MessageLookupByLibrary.simpleMessage(
+      "Account deleted successfully",
+    ),
     "accountDeletionDescription": MessageLookupByLibrary.simpleMessage(
       "The user has the right to request account closure and deletion of all saved financial data at any time through the application settings. The application management also reserves the right to suspend any account that violates these terms.",
     ),
@@ -91,6 +94,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "continueWithGoogle": MessageLookupByLibrary.simpleMessage(
       "Continue with Google",
     ),
+    "continueWithPassword": MessageLookupByLibrary.simpleMessage(
+      "Continue with password",
+    ),
     "createAccount": MessageLookupByLibrary.simpleMessage("Create Account"),
     "createNewAccount": MessageLookupByLibrary.simpleMessage(
       "Create New Account",
@@ -121,10 +127,15 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "dataUsageTitle": MessageLookupByLibrary.simpleMessage("Data Usage"),
     "date": MessageLookupByLibrary.simpleMessage("Date"),
+    "delete": MessageLookupByLibrary.simpleMessage("Delete"),
     "deleteAccount": MessageLookupByLibrary.simpleMessage("Delete Account"),
+    "deleteAccountConfirmation": MessageLookupByLibrary.simpleMessage(
+      "Are you sure you want to delete your account? This action cannot be undone.",
+    ),
     "dontHaveAccount": MessageLookupByLibrary.simpleMessage(
       "Don\'t have an account ?",
     ),
+    "edit": MessageLookupByLibrary.simpleMessage("Edit"),
     "education": MessageLookupByLibrary.simpleMessage("Education"),
     "email": MessageLookupByLibrary.simpleMessage("Email"),
     "emailAlreadyInUse": MessageLookupByLibrary.simpleMessage(
@@ -195,9 +206,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "noNewNotificationsHint": MessageLookupByLibrary.simpleMessage(
       "We\'ll notify you as soon as new alerts or financial summaries arrive.",
     ),
+    "noSupportedSignInMethod": MessageLookupByLibrary.simpleMessage(
+      "No supported sign-in method was found.",
+    ),
     "noTransactionsThisMonth": MessageLookupByLibrary.simpleMessage(
       "No transactions this month",
     ),
+    "note": MessageLookupByLibrary.simpleMessage("Note"),
     "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
     "other": MessageLookupByLibrary.simpleMessage("Other"),
     "password": MessageLookupByLibrary.simpleMessage("Password"),
@@ -220,6 +235,12 @@ class MessageLookup extends MessageLookupByLibrary {
       "Privacy Policy Updates",
     ),
     "privacyPolicy": MessageLookupByLibrary.simpleMessage("Privacy Policy"),
+    "reauthenticationMessage": MessageLookupByLibrary.simpleMessage(
+      "Please sign in again before deleting your account.",
+    ),
+    "recentLoginRequired": MessageLookupByLibrary.simpleMessage(
+      "Please sign in again to verify your identity before deleting your account.",
+    ),
     "remainingBalance": MessageLookupByLibrary.simpleMessage(
       "Remaining balance",
     ),
@@ -246,9 +267,13 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "termsAndConditions": MessageLookupByLibrary.simpleMessage("Terms"),
     "theme": MessageLookupByLibrary.simpleMessage("Appearance"),
+    "time": MessageLookupByLibrary.simpleMessage("Time"),
     "today": MessageLookupByLibrary.simpleMessage("Today"),
     "totalExpenses": MessageLookupByLibrary.simpleMessage("Expenses"),
     "totalIncome": MessageLookupByLibrary.simpleMessage("Total income"),
+    "transactionDetails": MessageLookupByLibrary.simpleMessage(
+      "Transaction Details",
+    ),
     "transactions": MessageLookupByLibrary.simpleMessage("Transactions"),
     "transportation": MessageLookupByLibrary.simpleMessage("Transportation"),
     "unknownError": MessageLookupByLibrary.simpleMessage(
@@ -262,6 +287,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Users have the right to access, modify, or request deletion of their data according to the options available in the application.",
     ),
     "userRightsTitle": MessageLookupByLibrary.simpleMessage("User Rights"),
+    "verifyYourIdentity": MessageLookupByLibrary.simpleMessage(
+      "Verify your identity",
+    ),
     "weakPassword": MessageLookupByLibrary.simpleMessage(
       "The password is too weak",
     ),

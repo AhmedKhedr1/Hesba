@@ -5,6 +5,7 @@ import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
 import 'package:hesba/Core/routes/app_routes.dart';
 import 'package:hesba/features/profile/data/models/settings_item_model.dart';
+import 'package:hesba/features/profile/presentation/views/widgets/delete_account_dialog.dart';
 import 'package:hesba/features/profile/presentation/views/widgets/language_dialog.dart';
 import 'package:hesba/features/profile/presentation/views/widgets/theme_mode_dialog.dart';
 
@@ -28,12 +29,13 @@ class SettingsItemsData {
           GoRouter.of(context).push(AppRoutes.privacyPolicyView);
         },
       ),
-      SettingsItemModel(
-        imageLight: AppAssets.contactusLight,
-        imageDark: AppAssets.contactusDark,
-        title: context.l10n.contactUs,
-        onTap: () {},
-      ),
+      // SettingsItemModel(
+      //   imageLight: AppAssets.contactusLight,
+      //   imageDark: AppAssets.contactusDark,
+      //   title: context.l10n.contactUs,
+      //   onTap: () {
+      //   },
+      // ),
     ];
   }
 
@@ -52,22 +54,27 @@ class SettingsItemsData {
         imageDark: AppAssets.languageDark,
         title: context.l10n.language,
         onTap: () {
-            showDialog(
-      context: context,
-      builder: (_) => const LanguageDialog(),
-    );
+          showDialog(context: context, builder: (_) => const LanguageDialog());
         },
       ),
     ];
   }
 
-  static List<SettingsItemModel> getAccountSettings(BuildContext context) {
+  static List<SettingsItemModel> getAccountSettings(
+    BuildContext context, {
+    required VoidCallback onDeleteAccount,
+  }) {
     return [
       SettingsItemModel(
-        imageLight: AppAssets.deleteDark,
+        imageLight: AppAssets.deleteLight,
         imageDark: AppAssets.deleteDark,
         title: context.l10n.deleteAccount,
-        onTap: () {},
+        onTap: () {
+          showDialog(
+            context: context,
+            builder: (_) => DeleteAccountDialog(onConfirm: onDeleteAccount),
+          );
+        },
         color: context.colors.logout,
       ),
     ];
