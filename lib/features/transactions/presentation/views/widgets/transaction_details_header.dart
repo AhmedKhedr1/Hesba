@@ -41,9 +41,8 @@ class TransactionDetailsHeader extends StatelessWidget {
             ),
           ),
           AppGap.vLg,
-          // category title
-          Text('أكل وشرب', style: AppTextStyles.title),
-          AppGap.vXl,
+          Text(transactionModel.category.title, style: AppTextStyles.title),
+          AppGap.vLg,
           Text(
             transactionModel.amount,
             style: AppTextStyles.headline.copyWith(
