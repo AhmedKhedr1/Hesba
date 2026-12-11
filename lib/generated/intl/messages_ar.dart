@@ -178,6 +178,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "هل أنت متأكد أنك تريد تسجيل الخروج؟",
     ),
     "logoutConfirmTitle": MessageLookupByLibrary.simpleMessage("تسجيل الخروج"),
+    "logoutSuccessfully": MessageLookupByLibrary.simpleMessage(
+      "تم تسجيل الخروج بنجاح",
+    ),
     "manageCategories": MessageLookupByLibrary.simpleMessage("إدارة الفئات"),
     "mustAcceptTerms": MessageLookupByLibrary.simpleMessage(
       "يجب الموافقة على الشروط وسياسة الخصوصية للمتابعة",

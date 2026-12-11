@@ -144,6 +144,7 @@
 "continueWithPassword": "Continue with password",
 "noSupportedSignInMethod": "No supported sign-in method was found.",
 "accountDeletedSuccessfully": "Account deleted successfully",
+  "logoutSuccessfully": "Logged out successfully",
 "transactionDetails": "Transaction Details",
 "time": "Time",
 "note": "Note",

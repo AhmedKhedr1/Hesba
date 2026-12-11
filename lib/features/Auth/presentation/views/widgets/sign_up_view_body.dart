@@ -4,10 +4,10 @@ import 'package:go_router/go_router.dart';
 import 'package:hesba/Core/constants/app_assets.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
 import 'package:hesba/Core/extensions/theme_extension.dart';
-import 'package:hesba/Core/helpers/snack_bar_helper.dart';
 import 'package:hesba/Core/routes/app_routes.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/utils/validators.dart';
+import 'package:hesba/features/Auth/presentation/listeners/google_signin_botton_listener.dart';
 import 'package:hesba/features/Auth/presentation/providers/sign_up/sign_up_notifier.dart';
 import 'package:hesba/features/Auth/presentation/providers/sign_up/sign_up_state.dart';
 import 'package:hesba/features/Auth/presentation/views/widgets/LabeledTextFormField.dart';
@@ -49,20 +49,7 @@ class _SignUpViewBodyState extends ConsumerState<SignUpViewBody> {
 
   @override
   Widget build(BuildContext context) {
-    ref.listen<SignUpState>(signUpProvider, (previous, next) {
-      if (!mounted) return;
-      switch (next) {
-        case SignUpFailure(:final errMessage):
-          SnackBarHelper.show(context, errMessage);
-        case SignUpSuccess():
-          SnackBarHelper.show(context, context.l10n.accountCreatedSuccessfully);
-        case SignUpInitial():
-        case SignUpLoading():
-          break;
-      }
-    });
     final isLoading = ref.watch(signUpProvider) is SignUpLoading;
-
     return SafeArea(
       child: Form(
         key: formkey,
@@ -131,7 +118,7 @@ class _SignUpViewBodyState extends ConsumerState<SignUpViewBody> {
                         ? AppAssets.passwordlight
                         : AppAssets.passwordDark,
                     isPassword: true,
-                    keyboardType: TextInputType.name,
+                    keyboardType: TextInputType.visiblePassword,
                     onSaved: (value) {
                       password = value!;
                     },
@@ -161,7 +148,7 @@ class _SignUpViewBodyState extends ConsumerState<SignUpViewBody> {
                   AppGap.vXs,
                   OrDivider(),
                   AppGap.vXs,
-                  GoogleSignInButton(),
+                  GoogleSigninBottonListener(child: GoogleSignInButton()),
                   AppGap.vMd,
                   HaveAndNotHaveAccount(
                     message: context.l10n.alreadyHaveAccount,

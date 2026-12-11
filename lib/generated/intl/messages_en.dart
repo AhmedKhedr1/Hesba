@@ -184,6 +184,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Are you sure you want to log out?",
     ),
     "logoutConfirmTitle": MessageLookupByLibrary.simpleMessage("Log Out"),
+    "logoutSuccessfully": MessageLookupByLibrary.simpleMessage(
+      "Logged out successfully",
+    ),
     "manageCategories": MessageLookupByLibrary.simpleMessage(
       "Manage Categories",
     ),

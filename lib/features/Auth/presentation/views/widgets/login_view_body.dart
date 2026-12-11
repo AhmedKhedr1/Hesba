@@ -4,16 +4,15 @@ import 'package:go_router/go_router.dart';
 import 'package:hesba/Core/constants/app_assets.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
 import 'package:hesba/Core/extensions/theme_extension.dart';
-import 'package:hesba/Core/helpers/snack_bar_helper.dart';
 import 'package:hesba/Core/routes/app_routes.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
+import 'package:hesba/features/Auth/presentation/listeners/google_signin_botton_listener.dart';
 import 'package:hesba/features/Auth/presentation/providers/login/login_notifier.dart';
 import 'package:hesba/features/Auth/presentation/providers/login/login_state.dart';
 import 'package:hesba/features/Auth/presentation/views/widgets/auth_header.dart';
 import 'package:hesba/features/Auth/presentation/views/widgets/auth_text_button.dart';
 import 'package:hesba/features/Auth/presentation/views/widgets/LabeledTextFormField.dart';
 import 'package:hesba/features/Auth/presentation/views/widgets/have_and_not_have_account.dart';
-import 'package:hesba/features/Auth/presentation/views/widgets/forget_password.dart';
 import 'package:hesba/features/Auth/presentation/views/widgets/google_signin_button.dart';
 import 'package:hesba/features/Auth/presentation/views/widgets/or_divider.dart';
 import 'package:hesba/Core/utils/validators.dart';
@@ -40,19 +39,6 @@ class _LoginViewBodyState extends ConsumerState<LoginViewBody> {
 
   @override
   Widget build(BuildContext context) {
-    ref.listen<LoginState>(loginProvider, (previous, next) {
-      if (!mounted) return;
-      switch (next) {
-        case LoginFailure(:final errMessage):
-          SnackBarHelper.show(context, errMessage);
-        case LoginSuccess():
-          SnackBarHelper.show(context, context.l10n.loginSuccessfully);
-         
-        case LoginInitial():
-        case LoginLoading():
-          break;
-      }
-    });
     final isLoading = ref.watch(loginProvider) is LoginLoading;
     return SafeArea(
       child: Form(
@@ -84,7 +70,7 @@ class _LoginViewBodyState extends ConsumerState<LoginViewBody> {
                 AppGap.vLg,
 
                 LabeledTextFormField(
-                  labelText: context.l10n.email,
+                  labelText: context.l10n.password,
                   hintText: '••••••••',
                   hintIcon: context.brightness == Brightness.light
                       ? AppAssets.passwordlight
@@ -97,8 +83,8 @@ class _LoginViewBodyState extends ConsumerState<LoginViewBody> {
                   validator: (value) =>
                       Validators.loginPassword(value, context.l10n),
                 ),
-                AppGap.vLg,
-                ForgetPassword(onTap: () {}),
+                // AppGap.vLg,
+                // ForgetPassword(onTap: () {}),
                 AppGap.vXl,
                 AuthTextButton(
                   onPressed: () {
@@ -110,7 +96,7 @@ class _LoginViewBodyState extends ConsumerState<LoginViewBody> {
                 AppGap.vXl,
                 OrDivider(),
                 AppGap.vXl,
-                GoogleSignInButton(),
+                GoogleSigninBottonListener(child: GoogleSignInButton()),
                 AppGap.vXxl,
                 HaveAndNotHaveAccount(
                   message: context.l10n.dontHaveAccount,

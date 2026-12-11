@@ -144,6 +144,7 @@
 "continueWithPassword": "المتابعة باستخدام كلمة المرور",
 "noSupportedSignInMethod": "لا توجد طريقة تسجيل دخول مدعومة لهذا الحساب.",
 "accountDeletedSuccessfully": "تم حذف الحساب بنجاح",
+  "logoutSuccessfully": "تم تسجيل الخروج بنجاح",
 "transactionDetails": "تفاصيل العملية",
 "time": "الوقت",
 "note": "الملاحظة",

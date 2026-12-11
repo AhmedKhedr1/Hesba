@@ -3,7 +3,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 import 'package:hesba/Core/extensions/app_colors_extension.dart';
 import 'package:hesba/Core/extensions/localization_extension.dart';
-import 'package:hesba/Core/helpers/snack_bar_helper.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
 import 'package:hesba/features/Auth/presentation/providers/sign_out/sign_out_notifier.dart';
@@ -13,11 +12,7 @@ class LogoutButton extends ConsumerWidget {
   const new({super.key});
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    ref.listen<SignOutState>(signOutProvider, (previous, next) {
-      if (next is SignOutFailure) {
-        SnackBarHelper.show(context, next.errMessage);
-      }
-    });
+
 
     final isLoading = ref.watch(signOutProvider) is SignOutLoading;
     return SliverToBoxAdapter(

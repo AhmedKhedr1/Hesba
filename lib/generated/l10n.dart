@@ -1240,6 +1240,16 @@ class S {
     );
   }
 
+  /// `Logged out successfully`
+  String get logoutSuccessfully {
+    return Intl.message(
+      'Logged out successfully',
+      name: 'logoutSuccessfully',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Transaction Details`
   String get transactionDetails {
     return Intl.message(

@@ -8,6 +8,7 @@ import 'package:hesba/Core/routes/app_routes.dart';
 import 'package:hesba/Core/themes/app_dimensions.dart';
 import 'package:hesba/Core/themes/app_text_styles.dart';
 import 'package:hesba/Core/widgets/themed_svg_icon.dart';
+import 'package:hesba/features/profile/presentation/listeners/profile_view_listener.dart';
 import 'package:hesba/features/profile/presentation/views/widgets/profile_view_body.dart';
 
 class ProfileView extends StatelessWidget {
@@ -15,13 +16,15 @@ class ProfileView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: _buildAppBar(context),
-      body: Column(
-        children: [
-          Row(children: [Expanded(child: Divider())]),
-          Expanded(child: ProfileViewBody()),
-        ],
+    return ProfileViewListener(
+      child: Scaffold(
+        appBar: _buildAppBar(context),
+        body: Column(
+          children: [
+            Row(children: [Expanded(child: Divider())]),
+            Expanded(child: ProfileViewBody()),
+          ],
+        ),
       ),
     );
   }
