@@ -16,7 +16,12 @@ class ProfileViewListener extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     ref.listen<DeleteUserState>(deleteUserProvider, (previous, next) {
       if (next is DeleteUserStateFailure) {
-        SnackBarHelper.show(context, next.errMessage);
+        SnackBarHelper.show(
+          context,
+          title: context.l10n.error,
+          message: next.errMessage,
+          type: AppSnackBarType.error,
+        );
 
         ref.read(deleteUserProvider.notifier).resetState();
       }
@@ -50,15 +55,30 @@ class ProfileViewListener extends ConsumerWidget {
       }
 
       if (next is DeleteUserStateSuccess) {
-        SnackBarHelper.show(context, context.l10n.accountDeletedSuccessfully);
+        SnackBarHelper.show(
+          context,
+          title: context.l10n.success,
+          message: context.l10n.accountDeletedSuccessfully,
+          type: AppSnackBarType.success,
+        );
       }
     });
     ref.listen<SignOutState>(signOutProvider, (previous, next) {
       if (next is SignOutFailure) {
-        SnackBarHelper.show(context, next.errMessage);
+        SnackBarHelper.show(
+          context,
+          title: context.l10n.error,
+          message: next.errMessage,
+          type: AppSnackBarType.error,
+        );
       }
       if (next is SignOutSuccess) {
-        SnackBarHelper.show(context, context.l10n.logoutSuccessfully);
+        SnackBarHelper.show(
+          context,
+          title: context.l10n.success,
+          message: context.l10n.logoutSuccessfully,
+          type: AppSnackBarType.success,
+        );
       }
     });
     return child;

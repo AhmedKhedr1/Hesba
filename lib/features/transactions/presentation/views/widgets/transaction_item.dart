@@ -96,7 +96,7 @@ class TransactionItem extends StatelessWidget {
                 ),
                 AppGap.vXs,
                 Text(
-                DateFormat('HH:mm').format(_transactionModel.dateTime),
+                  DateFormat('HH:mm').format(_transactionModel.dateTime),
                   style: AppTextStyles.caption.copyWith(
                     color: context.colors.textSecondary,
                   ),

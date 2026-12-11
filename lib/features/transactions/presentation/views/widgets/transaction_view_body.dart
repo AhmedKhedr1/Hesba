@@ -59,7 +59,7 @@ class TransactionViewBody extends StatelessWidget {
   Row _buildheader(BuildContext context) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.start,
-      children: [Text(context.l10n.transactions, style: AppTextStyles.heading)],
+      children: [Text(context.l10n.transactions, style: AppTextStyles.title)],
     );
   }
 }

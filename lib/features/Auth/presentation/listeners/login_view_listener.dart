@@ -6,7 +6,11 @@ import 'package:hesba/features/Auth/presentation/providers/login/login_notifier.
 import 'package:hesba/features/Auth/presentation/providers/login/login_state.dart';
 
 class LoginViewListener extends ConsumerWidget {
-  const new({super.key, required this.child});
+  const LoginViewListener({
+    super.key,
+    required this.child,
+  });
+
   final Widget child;
 
   @override
@@ -14,15 +18,27 @@ class LoginViewListener extends ConsumerWidget {
     ref.listen<LoginState>(loginProvider, (previous, next) {
       switch (next) {
         case LoginFailure(:final errMessage):
-          SnackBarHelper.show(context, errMessage);
+          SnackBarHelper.show(
+            context,
+            title: context.l10n.error,
+            message: errMessage,
+            type: AppSnackBarType.error,
+          );
+
         case LoginSuccess():
-          SnackBarHelper.show(context, context.l10n.loginSuccessfully);
+          SnackBarHelper.show(
+            context,
+            title: context.l10n.success,
+            message: context.l10n.loginSuccessfully,
+            type: AppSnackBarType.success,
+          );
 
         case LoginInitial():
         case LoginLoading():
           break;
       }
     });
+
     return child;
   }
 }

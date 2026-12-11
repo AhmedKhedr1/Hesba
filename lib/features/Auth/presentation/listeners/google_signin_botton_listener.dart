@@ -13,9 +13,20 @@ class GoogleSigninBottonListener extends ConsumerWidget {
     ref.listen<GoogleSignInState>(googleSignInProvider, (previous, next) {
       switch (next) {
         case GoogleSignInFailure(:final errMessage):
-          SnackBarHelper.show(context, errMessage);
+          SnackBarHelper.show(
+            context,
+
+            title: context.l10n.error,
+            message: errMessage,
+            type: AppSnackBarType.error,
+          );
         case GoogleSignInSuccess():
-          SnackBarHelper.show(context, context.l10n.loginSuccessfully);
+          SnackBarHelper.show(
+            context,
+            title: context.l10n.success,
+            message: context.l10n.loginSuccessfully,
+            type: AppSnackBarType.success,
+          );
 
         case GoogleSignInInitial():
         case GoogleSignInLoading():

@@ -153,6 +153,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Enter your full name",
     ),
     "entertainment": MessageLookupByLibrary.simpleMessage("Entertainment"),
+    "error": MessageLookupByLibrary.simpleMessage("Error"),
     "expense": MessageLookupByLibrary.simpleMessage("Expense"),
     "foodAndDrinks": MessageLookupByLibrary.simpleMessage("Food & Drinks"),
     "forgotPassword": MessageLookupByLibrary.simpleMessage("Forgot Password?"),
@@ -261,6 +262,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Start tracking your expenses in just one minute",
     ),
     "statistics": MessageLookupByLibrary.simpleMessage("Statistics"),
+    "success": MessageLookupByLibrary.simpleMessage("Success"),
     "systemTheme": MessageLookupByLibrary.simpleMessage("System"),
     "termsAcceptanceDescription": MessageLookupByLibrary.simpleMessage(
       "By accessing or using the Hesba application, you expressly acknowledge and agree unconditionally to comply with all the terms of this agreement and its associated Privacy Policy.",

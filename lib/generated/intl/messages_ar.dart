@@ -147,6 +147,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "enterEmail": MessageLookupByLibrary.simpleMessage("أدخل بريدك الإلكتروني"),
     "enterFullName": MessageLookupByLibrary.simpleMessage("أدخل اسمك الكامل"),
     "entertainment": MessageLookupByLibrary.simpleMessage("ترفيه"),
+    "error": MessageLookupByLibrary.simpleMessage("خطأ"),
     "expense": MessageLookupByLibrary.simpleMessage("مصروف"),
     "foodAndDrinks": MessageLookupByLibrary.simpleMessage("أكل وشرب"),
     "forgotPassword": MessageLookupByLibrary.simpleMessage(
@@ -249,6 +250,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "ابدأ بتسجيل مصاريفك في دقيقة واحدة",
     ),
     "statistics": MessageLookupByLibrary.simpleMessage("الإحصائيات"),
+    "success": MessageLookupByLibrary.simpleMessage("نجاح"),
     "systemTheme": MessageLookupByLibrary.simpleMessage("حسب إعدادات الجهاز"),
     "termsAcceptanceDescription": MessageLookupByLibrary.simpleMessage(
       "يشكل دخولك إلى تطبيق حسبه أو استخدامه إقرارًا صريحًا وموافقة غير مشروطة على الالتزام بجميع بنود هذه الاتفاقية وسياسة الخصوصية التابعة لها.",

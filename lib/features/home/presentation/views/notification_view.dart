@@ -13,7 +13,7 @@ class NotificationView extends StatelessWidget {
         titleSpacing: 0,
         backgroundColor: Colors.transparent,
         scrolledUnderElevation: 0,
-        title: Text(context.l10n.notifications, style: AppTextStyles.heading),
+        title: Text(context.l10n.notifications, style: AppTextStyles.title),
         centerTitle: true,
       ),
       body: Column(
